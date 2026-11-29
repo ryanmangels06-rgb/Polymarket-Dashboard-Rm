@@ -1,7 +1,7 @@
 {
   "source": "Polymarket US (polymarket.us) \u2014 official public SDK",
   "exchange": "polymarket_us",
-  "fetched_utc": "2026-11-29T15:21:20.356524+00:00",
+  "fetched_utc": "2026-11-29T16:09:49.765190+00:00",
   "quote_count": 80,
   "games_count": 1,
   "events_considered": 6,
@@ -26,23 +26,23 @@
           "spread": 0.0025,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:17:46.876492+00:00",
+          "quote_checked_utc": "2026-11-29T16:06:21.351053+00:00",
           "quote_warning": null
         },
         {
-          "slug": "asc-nfl-ten-jax-2026-11-29-1h-pos-27pt5",
-          "title": "JAX -27.5 1H",
+          "slug": "asc-nfl-ten-jax-2026-11-29-pos-60pt5",
+          "title": "JAX -60.5",
           "outcome": "Tennessee Titans",
           "side_verified": true,
           "side_source": "marketSides.long.team",
           "type": "Spread",
-          "line": "Handicap 27.5 (check sign)",
-          "bid": 0.98,
-          "ask": 0.99,
+          "line": "Handicap 60.5 (check sign)",
+          "bid": 0.985,
+          "ask": 0.995,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:17:46.888001+00:00",
+          "quote_checked_utc": "2026-11-29T16:06:21.363409+00:00",
           "quote_warning": null
         },
         {
@@ -58,7 +58,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:17:46.980300+00:00",
+          "quote_checked_utc": "2026-11-29T16:06:21.381003+00:00",
           "quote_warning": null
         },
         {
@@ -74,7 +74,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:17:47.070630+00:00",
+          "quote_checked_utc": "2026-11-29T16:06:21.401929+00:00",
           "quote_warning": null
         },
         {
@@ -90,7 +90,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:17:47.175097+00:00",
+          "quote_checked_utc": "2026-11-29T16:06:21.421526+00:00",
           "quote_warning": null
         },
         {
@@ -106,7 +106,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:17:47.258596+00:00",
+          "quote_checked_utc": "2026-11-29T16:06:21.439944+00:00",
           "quote_warning": null
         },
         {
@@ -122,7 +122,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:17:57.386401+00:00",
+          "quote_checked_utc": "2026-11-29T16:06:31.507052+00:00",
           "quote_warning": null
         },
         {
@@ -138,7 +138,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:17:57.513640+00:00",
+          "quote_checked_utc": "2026-11-29T16:06:41.566817+00:00",
           "quote_warning": null
         },
         {
@@ -154,7 +154,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:17:57.631161+00:00",
+          "quote_checked_utc": "2026-11-29T16:06:41.581820+00:00",
           "quote_warning": null
         },
         {
@@ -165,13 +165,13 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap 51.5 (check sign)",
-          "bid": null,
-          "ask": null,
-          "spread": null,
+          "bid": 0.965,
+          "ask": 0.99,
+          "spread": 0.025,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:17:57.744044+00:00",
-          "quote_warning": "Quote unavailable: <!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class"
+          "quote_checked_utc": "2026-11-29T16:06:41.597693+00:00",
+          "quote_warning": null
         },
         {
           "slug": "asc-nfl-ten-jax-2026-11-29-pos-54pt5",
@@ -186,23 +186,7 @@
           "spread": 0.035,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:18:07.789636+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "asc-nfl-ten-jax-2026-11-29-pos-60pt5",
-          "title": "JAX -60.5",
-          "outcome": "Tennessee Titans",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Spread",
-          "line": "Handicap 60.5 (check sign)",
-          "bid": 0.985,
-          "ask": 0.99,
-          "spread": 0.005,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-11-29T15:18:07.801985+00:00",
+          "quote_checked_utc": "2026-11-29T16:06:41.610682+00:00",
           "quote_warning": null
         },
         {
@@ -218,7 +202,7 @@
           "spread": 0.005,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:18:07.814269+00:00",
+          "quote_checked_utc": "2026-11-29T16:06:41.625972+00:00",
           "quote_warning": null
         },
         {
@@ -234,7 +218,7 @@
           "spread": 0.005,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:18:07.827253+00:00",
+          "quote_checked_utc": "2026-11-29T16:06:51.687284+00:00",
           "quote_warning": null
         },
         {
@@ -250,7 +234,7 @@
           "spread": 0.005,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:18:07.839084+00:00",
+          "quote_checked_utc": "2026-11-29T16:07:01.744615+00:00",
           "quote_warning": null
         },
         {
@@ -266,7 +250,23 @@
           "spread": 0.015,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:18:17.988013+00:00",
+          "quote_checked_utc": "2026-11-29T16:07:01.760759+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "asc-nfl-ten-jax-2026-11-29-1h-pos-27pt5",
+          "title": "JAX -27.5 1H",
+          "outcome": "Tennessee Titans",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Spread",
+          "line": "Handicap 27.5 (check sign)",
+          "bid": 0.97,
+          "ask": 0.98,
+          "spread": 0.01,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-11-29T16:07:01.777250+00:00",
           "quote_warning": null
         },
         {
@@ -282,7 +282,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:18:18.102682+00:00",
+          "quote_checked_utc": "2026-11-29T16:07:01.795072+00:00",
           "quote_warning": null
         },
         {
@@ -298,7 +298,7 @@
           "spread": 0.005,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:18:18.216484+00:00",
+          "quote_checked_utc": "2026-11-29T16:07:01.810712+00:00",
           "quote_warning": null
         },
         {
@@ -314,7 +314,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:18:18.321537+00:00",
+          "quote_checked_utc": "2026-11-29T16:07:11.877785+00:00",
           "quote_warning": null
         },
         {
@@ -330,7 +330,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:18:18.446076+00:00",
+          "quote_checked_utc": "2026-11-29T16:07:21.938458+00:00",
           "quote_warning": null
         },
         {
@@ -346,23 +346,23 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:18:28.604930+00:00",
+          "quote_checked_utc": "2026-11-29T16:07:21.958450+00:00",
           "quote_warning": null
         },
         {
-          "slug": "tsc-nfl-ten-jax-2026-11-29-total-26pt5",
-          "title": "Over 26.5 points",
-          "outcome": "Over",
+          "slug": "asc-nfl-ten-jax-2026-11-29-pos-41pt5",
+          "title": "JAX -41.5",
+          "outcome": "Tennessee Titans",
           "side_verified": true,
           "side_source": "marketSides.long.team",
-          "type": "Total",
-          "line": "Total 26.5",
-          "bid": 0.975,
-          "ask": 0.98,
-          "spread": 0.005,
+          "type": "Spread",
+          "line": "Handicap 41.5 (check sign)",
+          "bid": 0.965,
+          "ask": 0.975,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:18:28.723934+00:00",
+          "quote_checked_utc": "2026-11-29T16:07:21.975988+00:00",
           "quote_warning": null
         },
         {
@@ -378,39 +378,7 @@
           "spread": 0.005,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:18:28.851113+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-ten-jax-2026-11-29-pyd-trelaw-gte150",
-          "title": "Trevor Lawrence 150+ Pass Yds",
-          "outcome": "Jacksonville Jaguars",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "150",
-          "bid": 0.87,
-          "ask": 0.97,
-          "spread": 0.1,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-11-29T15:18:28.969645+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-ten-jax-2026-11-29-rec-britho-gte1",
-          "title": "Brian Thomas Jr. 1+ Rec",
-          "outcome": "Jacksonville Jaguars",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "1",
-          "bid": 0.96,
-          "ask": 0.97,
-          "spread": 0.01,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-11-29T15:18:39.128587+00:00",
+          "quote_checked_utc": "2026-11-29T16:07:21.995088+00:00",
           "quote_warning": null
         },
         {
@@ -426,7 +394,7 @@
           "spread": 0.11,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:18:39.255574+00:00",
+          "quote_checked_utc": "2026-11-29T16:07:22.013795+00:00",
           "quote_warning": null
         },
         {
@@ -442,7 +410,23 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:18:39.344837+00:00",
+          "quote_checked_utc": "2026-11-29T16:07:32.071902+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "tsc-nfl-ten-jax-2026-11-29-total-26pt5",
+          "title": "Over 26.5 points",
+          "outcome": "Over",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Total",
+          "line": "Total 26.5",
+          "bid": 0.965,
+          "ask": 0.97,
+          "spread": 0.005,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-11-29T16:07:42.130693+00:00",
           "quote_warning": null
         },
         {
@@ -458,39 +442,7 @@
           "spread": 0.005,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:18:39.434740+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "asc-nfl-ten-jax-2026-11-29-pos-41pt5",
-          "title": "JAX -41.5",
-          "outcome": "Tennessee Titans",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Spread",
-          "line": "Handicap 41.5 (check sign)",
-          "bid": 0.955,
-          "ask": 0.96,
-          "spread": 0.005,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-11-29T15:18:39.559986+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "asc-nfl-ten-jax-2026-11-29-1h-pos-23pt5",
-          "title": "JAX -23.5 1H",
-          "outcome": "Tennessee Titans",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Spread",
-          "line": "Handicap 23.5 (check sign)",
-          "bid": 0.94,
-          "ask": 0.95,
-          "spread": 0.01,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-11-29T15:18:49.686121+00:00",
+          "quote_checked_utc": "2026-11-29T16:07:42.146759+00:00",
           "quote_warning": null
         },
         {
@@ -506,7 +458,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:18:49.791726+00:00",
+          "quote_checked_utc": "2026-11-29T16:07:42.160460+00:00",
           "quote_warning": null
         },
         {
@@ -522,23 +474,23 @@
           "spread": 0.005,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:18:49.925367+00:00",
+          "quote_checked_utc": "2026-11-29T16:07:42.177768+00:00",
           "quote_warning": null
         },
         {
-          "slug": "tsc-nfl-ten-jax-2026-11-29-total-29pt5",
-          "title": "Over 29.5 points",
-          "outcome": "Over",
+          "slug": "astatc-nfl-ten-jax-2026-11-29-pyd-trelaw-gte150",
+          "title": "Trevor Lawrence 150+ Pass Yds",
+          "outcome": "Jacksonville Jaguars",
           "side_verified": true,
           "side_source": "marketSides.long.team",
-          "type": "Total",
-          "line": "Total 29.5",
-          "bid": 0.945,
+          "type": "Props & other",
+          "line": "150",
+          "bid": 0.84,
           "ask": 0.95,
-          "spread": 0.005,
+          "spread": 0.11,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:18:49.946922+00:00",
+          "quote_checked_utc": "2026-11-29T16:07:42.194419+00:00",
           "quote_warning": null
         },
         {
@@ -554,23 +506,23 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:18:50.034669+00:00",
+          "quote_checked_utc": "2026-11-29T16:07:52.247133+00:00",
           "quote_warning": null
         },
         {
-          "slug": "asc-nfl-ten-jax-2026-11-29-pos-33pt5",
-          "title": "JAX -33.5",
-          "outcome": "Tennessee Titans",
+          "slug": "tsc-nfl-ten-jax-2026-11-29-total-29pt5",
+          "title": "Over 29.5 points",
+          "outcome": "Over",
           "side_verified": true,
           "side_source": "marketSides.long.team",
-          "type": "Spread",
-          "line": "Handicap 33.5 (check sign)",
+          "type": "Total",
+          "line": "Total 29.5",
           "bid": 0.94,
           "ask": 0.945,
           "spread": 0.005,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:19:00.180119+00:00",
+          "quote_checked_utc": "2026-11-29T16:08:02.315420+00:00",
           "quote_warning": null
         },
         {
@@ -586,7 +538,23 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:19:00.310119+00:00",
+          "quote_checked_utc": "2026-11-29T16:08:02.347622+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "asc-nfl-ten-jax-2026-11-29-pos-33pt5",
+          "title": "JAX -33.5",
+          "outcome": "Tennessee Titans",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Spread",
+          "line": "Handicap 33.5 (check sign)",
+          "bid": 0.935,
+          "ask": 0.94,
+          "spread": 0.005,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-11-29T16:08:02.368136+00:00",
           "quote_warning": null
         },
         {
@@ -602,7 +570,23 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:19:00.420155+00:00",
+          "quote_checked_utc": "2026-11-29T16:08:02.391948+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "asc-nfl-ten-jax-2026-11-29-1h-pos-23pt5",
+          "title": "JAX -23.5 1H",
+          "outcome": "Tennessee Titans",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Spread",
+          "line": "Handicap 23.5 (check sign)",
+          "bid": 0.92,
+          "ask": 0.93,
+          "spread": 0.01,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-11-29T16:08:02.411246+00:00",
           "quote_warning": null
         },
         {
@@ -618,7 +602,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:19:00.440762+00:00",
+          "quote_checked_utc": "2026-11-29T16:08:18.489520+00:00",
           "quote_warning": null
         },
         {
@@ -629,13 +613,13 @@
           "side_source": "marketSides.long.team",
           "type": "Total",
           "line": "Total 17.5",
-          "bid": null,
-          "ask": null,
-          "spread": null,
+          "bid": 0.92,
+          "ask": 0.93,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:19:00.554050+00:00",
-          "quote_warning": "Quote unavailable: <!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class"
+          "quote_checked_utc": "2026-11-29T16:08:18.505218+00:00",
+          "quote_warning": null
         },
         {
           "slug": "tsc-nfl-ten-jax-2026-11-29-tt-jax-19pt5",
@@ -650,7 +634,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:19:10.607260+00:00",
+          "quote_checked_utc": "2026-11-29T16:08:18.521010+00:00",
           "quote_warning": null
         },
         {
@@ -666,7 +650,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:19:20.686758+00:00",
+          "quote_checked_utc": "2026-11-29T16:08:18.536425+00:00",
           "quote_warning": null
         },
         {
@@ -682,7 +666,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:19:20.802842+00:00",
+          "quote_checked_utc": "2026-11-29T16:08:28.596919+00:00",
           "quote_warning": null
         },
         {
@@ -698,7 +682,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:19:20.926647+00:00",
+          "quote_checked_utc": "2026-11-29T16:08:28.627512+00:00",
           "quote_warning": null
         },
         {
@@ -714,7 +698,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:19:21.017727+00:00",
+          "quote_checked_utc": "2026-11-29T16:08:28.652079+00:00",
           "quote_warning": null
         },
         {
@@ -730,7 +714,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:19:21.111108+00:00",
+          "quote_checked_utc": "2026-11-29T16:08:28.667354+00:00",
           "quote_warning": null
         },
         {
@@ -746,7 +730,7 @@
           "spread": 0.005,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:19:31.245280+00:00",
+          "quote_checked_utc": "2026-11-29T16:08:28.685207+00:00",
           "quote_warning": null
         },
         {
@@ -762,7 +746,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:19:41.389530+00:00",
+          "quote_checked_utc": "2026-11-29T16:08:38.737109+00:00",
           "quote_warning": null
         },
         {
@@ -778,7 +762,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:19:41.482338+00:00",
+          "quote_checked_utc": "2026-11-29T16:08:38.761422+00:00",
           "quote_warning": null
         },
         {
@@ -794,7 +778,7 @@
           "spread": 0.005,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:19:41.599163+00:00",
+          "quote_checked_utc": "2026-11-29T16:08:38.776449+00:00",
           "quote_warning": null
         },
         {
@@ -810,7 +794,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:19:41.721015+00:00",
+          "quote_checked_utc": "2026-11-29T16:08:38.811957+00:00",
           "quote_warning": null
         },
         {
@@ -826,7 +810,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:19:41.838688+00:00",
+          "quote_checked_utc": "2026-11-29T16:08:48.872388+00:00",
           "quote_warning": null
         },
         {
@@ -837,13 +821,13 @@
           "side_source": "marketSides.long.team",
           "type": "Total",
           "line": "Total 2.5",
-          "bid": null,
-          "ask": null,
-          "spread": null,
+          "bid": 0.89,
+          "ask": 0.9,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:19:51.985177+00:00",
-          "quote_warning": "Quote unavailable: <!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class"
+          "quote_checked_utc": "2026-11-29T16:08:48.890014+00:00",
+          "quote_warning": null
         },
         {
           "slug": "tsc-nfl-ten-jax-2026-11-29-3q-2pt5",
@@ -858,7 +842,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:20:01.038940+00:00",
+          "quote_checked_utc": "2026-11-29T16:08:48.906151+00:00",
           "quote_warning": null
         },
         {
@@ -874,7 +858,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:20:01.157465+00:00",
+          "quote_checked_utc": "2026-11-29T16:08:48.933562+00:00",
           "quote_warning": null
         },
         {
@@ -890,7 +874,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:20:01.262020+00:00",
+          "quote_checked_utc": "2026-11-29T16:08:48.951807+00:00",
           "quote_warning": null
         },
         {
@@ -906,7 +890,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:20:01.356501+00:00",
+          "quote_checked_utc": "2026-11-29T16:08:59.011862+00:00",
           "quote_warning": null
         },
         {
@@ -922,24 +906,8 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:20:01.492939+00:00",
+          "quote_checked_utc": "2026-11-29T16:08:59.034170+00:00",
           "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-ten-jax-2026-11-29-recyd-cartat-gte20",
-          "title": "Carnell Tate 20+ Rec Yds",
-          "outcome": "Tennessee Titans",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "20",
-          "bid": null,
-          "ask": null,
-          "spread": null,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-11-29T15:20:01.616965+00:00",
-          "quote_warning": "Quote unavailable: <!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class"
         },
         {
           "slug": "astatc-nfl-ten-jax-2026-11-29-recyd-joscam-gte10",
@@ -954,7 +922,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:20:11.665146+00:00",
+          "quote_checked_utc": "2026-11-29T16:08:59.059653+00:00",
           "quote_warning": null
         },
         {
@@ -970,7 +938,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:20:11.773865+00:00",
+          "quote_checked_utc": "2026-11-29T16:08:59.080870+00:00",
           "quote_warning": null
         },
         {
@@ -986,7 +954,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:20:21.935175+00:00",
+          "quote_checked_utc": "2026-11-29T16:08:59.099032+00:00",
           "quote_warning": null
         },
         {
@@ -1002,7 +970,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:20:22.058615+00:00",
+          "quote_checked_utc": "2026-11-29T16:09:09.167931+00:00",
           "quote_warning": null
         },
         {
@@ -1018,7 +986,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:20:22.148841+00:00",
+          "quote_checked_utc": "2026-11-29T16:09:09.193070+00:00",
           "quote_warning": null
         },
         {
@@ -1034,7 +1002,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:20:22.254576+00:00",
+          "quote_checked_utc": "2026-11-29T16:09:09.216442+00:00",
           "quote_warning": null
         },
         {
@@ -1050,7 +1018,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:20:22.377433+00:00",
+          "quote_checked_utc": "2026-11-29T16:09:09.248499+00:00",
           "quote_warning": null
         },
         {
@@ -1066,7 +1034,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:20:32.539277+00:00",
+          "quote_checked_utc": "2026-11-29T16:09:09.266932+00:00",
           "quote_warning": null
         },
         {
@@ -1082,7 +1050,7 @@
           "spread": 0.005,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:20:42.685473+00:00",
+          "quote_checked_utc": "2026-11-29T16:09:19.334375+00:00",
           "quote_warning": null
         },
         {
@@ -1098,7 +1066,7 @@
           "spread": 0.005,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:20:42.778184+00:00",
+          "quote_checked_utc": "2026-11-29T16:09:19.352015+00:00",
           "quote_warning": null
         },
         {
@@ -1114,7 +1082,23 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:20:42.897981+00:00",
+          "quote_checked_utc": "2026-11-29T16:09:19.382928+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "astatc-nfl-ten-jax-2026-11-29-recyd-cartat-gte20",
+          "title": "Carnell Tate 20+ Rec Yds",
+          "outcome": "Tennessee Titans",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Props & other",
+          "line": "20",
+          "bid": 0.85,
+          "ask": 0.86,
+          "spread": 0.01,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-11-29T16:09:19.401634+00:00",
           "quote_warning": null
         },
         {
@@ -1125,12 +1109,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "30",
-          "bid": 0.84,
+          "bid": 0.85,
           "ask": 0.86,
-          "spread": 0.02,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:20:43.004789+00:00",
+          "quote_checked_utc": "2026-11-29T16:09:19.421039+00:00",
           "quote_warning": null
         },
         {
@@ -1146,23 +1130,7 @@
           "spread": 0.005,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:20:43.111205+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-ten-jax-2026-11-29-fpts-chrrod-gte8",
-          "title": "Chris Rodriguez Jr. O8 FPTS",
-          "outcome": "Jacksonville Jaguars",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "8",
-          "bid": 0.77,
-          "ask": 0.78,
-          "spread": 0.01,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-11-29T15:20:53.238264+00:00",
+          "quote_checked_utc": "2026-11-29T16:09:29.478953+00:00",
           "quote_warning": null
         },
         {
@@ -1178,7 +1146,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:20:53.358126+00:00",
+          "quote_checked_utc": "2026-11-29T16:09:29.491600+00:00",
           "quote_warning": null
         },
         {
@@ -1194,7 +1162,23 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:21:01.490479+00:00",
+          "quote_checked_utc": "2026-11-29T16:09:29.504342+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "astatc-nfl-ten-jax-2026-11-29-rec-joscam-gte2",
+          "title": "Josh Cameron 2+ Rec",
+          "outcome": "Jacksonville Jaguars",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Props & other",
+          "line": "2",
+          "bid": 0.82,
+          "ask": 0.84,
+          "spread": 0.02,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-11-29T16:09:29.516784+00:00",
           "quote_warning": null
         },
         {
@@ -1210,7 +1194,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:21:01.582228+00:00",
+          "quote_checked_utc": "2026-11-29T16:09:29.534279+00:00",
           "quote_warning": null
         },
         {
@@ -1226,39 +1210,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:21:01.708308+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-ten-jax-2026-11-29-rec-joscam-gte2",
-          "title": "Josh Cameron 2+ Rec",
-          "outcome": "Jacksonville Jaguars",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "2",
-          "bid": 0.82,
-          "ask": 0.83,
-          "spread": 0.01,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-11-29T15:21:01.823138+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-ten-jax-2026-11-29-race14-jax",
-          "title": "JAX first to 14",
-          "outcome": "Jacksonville Jaguars",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "14",
-          "bid": 0.81,
-          "ask": 0.82,
-          "spread": 0.01,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-11-29T15:21:09.968309+00:00",
+          "quote_checked_utc": "2026-11-29T16:09:39.596807+00:00",
           "quote_warning": null
         },
         {
@@ -1274,7 +1226,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:21:20.133211+00:00",
+          "quote_checked_utc": "2026-11-29T16:09:39.620520+00:00",
           "quote_warning": null
         },
         {
@@ -1290,7 +1242,55 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-11-29T15:21:20.245756+00:00",
+          "quote_checked_utc": "2026-11-29T16:09:39.645243+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "tsc-nfl-ten-jax-2026-11-29-2q-9pt5",
+          "title": "Over 9.5 2Q",
+          "outcome": "Over",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Total",
+          "line": "Total 9.5",
+          "bid": 0.81,
+          "ask": 0.82,
+          "spread": 0.01,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-11-29T16:09:39.666998+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "tsc-nfl-ten-jax-2026-11-29-tt-ten-9pt5",
+          "title": "TEN over 9.5 points",
+          "outcome": "Tennessee Titans",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Total",
+          "line": "Total 9.5",
+          "bid": 0.81,
+          "ask": 0.82,
+          "spread": 0.01,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-11-29T16:09:39.689297+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "tsc-nfl-ten-jax-2026-11-29-total-36pt5",
+          "title": "Over 36.5 points",
+          "outcome": "Over",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Total",
+          "line": "Total 36.5",
+          "bid": 0.81,
+          "ask": 0.815,
+          "spread": 0.005,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-11-29T16:09:49.750551+00:00",
           "quote_warning": null
         }
       ],
