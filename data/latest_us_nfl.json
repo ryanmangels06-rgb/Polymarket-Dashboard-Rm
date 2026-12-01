@@ -1,7 +1,7 @@
 {
   "source": "Polymarket US (polymarket.us) \u2014 official public SDK",
   "exchange": "polymarket_us",
-  "fetched_utc": "2026-12-01T10:05:39.084716+00:00",
+  "fetched_utc": "2026-12-01T12:16:42.277522+00:00",
   "quote_count": 80,
   "games_count": 1,
   "events_considered": 6,
@@ -26,7 +26,7 @@
           "spread": 0.0025,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:02:18.961603+00:00",
+          "quote_checked_utc": "2026-12-01T12:12:57.411369+00:00",
           "quote_warning": null
         },
         {
@@ -42,7 +42,7 @@
           "spread": 0.09,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:02:18.973766+00:00",
+          "quote_checked_utc": "2026-12-01T12:12:57.424012+00:00",
           "quote_warning": null
         },
         {
@@ -58,7 +58,7 @@
           "spread": 0.1,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:02:18.990054+00:00",
+          "quote_checked_utc": "2026-12-01T12:12:57.434431+00:00",
           "quote_warning": null
         },
         {
@@ -74,7 +74,7 @@
           "spread": 0.09,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:02:19.006192+00:00",
+          "quote_checked_utc": "2026-12-01T12:12:57.445477+00:00",
           "quote_warning": null
         },
         {
@@ -90,7 +90,7 @@
           "spread": 0.06,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:02:19.028928+00:00",
+          "quote_checked_utc": "2026-12-01T12:12:57.455287+00:00",
           "quote_warning": null
         },
         {
@@ -106,7 +106,7 @@
           "spread": 0.08,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:02:19.045215+00:00",
+          "quote_checked_utc": "2026-12-01T12:12:57.469390+00:00",
           "quote_warning": null
         },
         {
@@ -122,7 +122,7 @@
           "spread": 0.08,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:02:29.100592+00:00",
+          "quote_checked_utc": "2026-12-01T12:13:07.523775+00:00",
           "quote_warning": null
         },
         {
@@ -138,7 +138,7 @@
           "spread": 0.07,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:02:29.117168+00:00",
+          "quote_checked_utc": "2026-12-01T12:13:07.541850+00:00",
           "quote_warning": null
         },
         {
@@ -154,7 +154,7 @@
           "spread": 0.125,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:02:29.130368+00:00",
+          "quote_checked_utc": "2026-12-01T12:13:07.560712+00:00",
           "quote_warning": null
         },
         {
@@ -170,7 +170,7 @@
           "spread": 0.125,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:02:29.145974+00:00",
+          "quote_checked_utc": "2026-12-01T12:13:07.578956+00:00",
           "quote_warning": null
         },
         {
@@ -181,12 +181,12 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap 28.5 (check sign)",
-          "bid": 0.855,
+          "bid": 0.86,
           "ask": 0.99,
-          "spread": 0.135,
+          "spread": 0.13,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:02:29.163892+00:00",
+          "quote_checked_utc": "2026-12-01T12:13:15.616209+00:00",
           "quote_warning": null
         },
         {
@@ -197,12 +197,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "100",
-          "bid": 0.71,
+          "bid": 0.75,
           "ask": 0.99,
-          "spread": 0.28,
+          "spread": 0.24,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:02:37.204537+00:00",
+          "quote_checked_utc": "2026-12-01T12:13:15.628843+00:00",
           "quote_warning": null
         },
         {
@@ -213,12 +213,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "150",
-          "bid": 0.72,
+          "bid": 0.68,
           "ask": 0.99,
-          "spread": 0.27,
+          "spread": 0.31,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:02:37.222169+00:00",
+          "quote_checked_utc": "2026-12-01T12:13:15.640297+00:00",
           "quote_warning": null
         },
         {
@@ -229,12 +229,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "10",
-          "bid": 0.64,
+          "bid": 0.63,
           "ask": 0.99,
-          "spread": 0.35,
+          "spread": 0.36,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:02:37.241014+00:00",
+          "quote_checked_utc": "2026-12-01T12:13:23.667996+00:00",
           "quote_warning": null
         },
         {
@@ -245,12 +245,12 @@
           "side_source": "marketSides.long.team",
           "type": "Total",
           "line": "Total 18.5",
-          "bid": 0.88,
+          "bid": 0.89,
           "ask": 0.99,
-          "spread": 0.11,
+          "spread": 0.1,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:02:37.252793+00:00",
+          "quote_checked_utc": "2026-12-01T12:13:23.679418+00:00",
           "quote_warning": null
         },
         {
@@ -261,12 +261,12 @@
           "side_source": "marketSides.long.team",
           "type": "Total",
           "line": "Total 21.5",
-          "bid": 0.875,
+          "bid": 0.925,
           "ask": 0.99,
-          "spread": 0.115,
+          "spread": 0.065,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:02:47.307022+00:00",
+          "quote_checked_utc": "2026-12-01T12:13:23.691222+00:00",
           "quote_warning": null
         },
         {
@@ -282,7 +282,7 @@
           "spread": 0.06,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:02:47.319367+00:00",
+          "quote_checked_utc": "2026-12-01T12:13:33.736660+00:00",
           "quote_warning": null
         },
         {
@@ -298,7 +298,7 @@
           "spread": 0.075,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:02:47.333155+00:00",
+          "quote_checked_utc": "2026-12-01T12:13:33.754907+00:00",
           "quote_warning": null
         },
         {
@@ -314,7 +314,7 @@
           "spread": 0.085,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:02:47.346735+00:00",
+          "quote_checked_utc": "2026-12-01T12:13:33.769025+00:00",
           "quote_warning": null
         },
         {
@@ -330,7 +330,7 @@
           "spread": 0.105,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:02:55.385531+00:00",
+          "quote_checked_utc": "2026-12-01T12:13:43.805590+00:00",
           "quote_warning": null
         },
         {
@@ -346,7 +346,7 @@
           "spread": 0.27,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:02:55.396700+00:00",
+          "quote_checked_utc": "2026-12-01T12:13:43.815096+00:00",
           "quote_warning": null
         },
         {
@@ -362,7 +362,7 @@
           "spread": 0.31,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:02:55.416075+00:00",
+          "quote_checked_utc": "2026-12-01T12:13:43.824565+00:00",
           "quote_warning": null
         },
         {
@@ -373,28 +373,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "10",
-          "bid": 0.67,
+          "bid": 0.73,
           "ask": 0.98,
-          "spread": 0.31,
+          "spread": 0.25,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:03:05.467398+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-kc-lar-2026-12-03-ryd-emmjoh-gte5",
-          "title": "Emmett Johnson 5+ Rush Yds",
-          "outcome": "Kansas City Chiefs",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "5",
-          "bid": 0.6,
-          "ask": 0.98,
-          "spread": 0.38,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-01T10:03:05.481106+00:00",
+          "quote_checked_utc": "2026-12-01T12:13:53.862550+00:00",
           "quote_warning": null
         },
         {
@@ -410,7 +394,23 @@
           "spread": 0.06,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:03:05.497534+00:00",
+          "quote_checked_utc": "2026-12-01T12:13:53.882318+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "astatc-nfl-kc-lar-2026-12-03-recyd-rasric-gte10",
+          "title": "Rashee Rice 10+ Rec Yds",
+          "outcome": "Kansas City Chiefs",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Props & other",
+          "line": "10",
+          "bid": 0.74,
+          "ask": 0.97,
+          "spread": 0.23,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-01T12:13:53.898657+00:00",
           "quote_warning": null
         },
         {
@@ -426,7 +426,23 @@
           "spread": 0.29,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:03:05.516806+00:00",
+          "quote_checked_utc": "2026-12-01T12:14:03.942700+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "astatc-nfl-kc-lar-2026-12-03-tfg-lar-0pt5",
+          "title": "LAR over 0.5 field goals",
+          "outcome": "Los Angeles Rams",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Props & other",
+          "line": "0.5",
+          "bid": 0.65,
+          "ask": 0.97,
+          "spread": 0.32,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-01T12:14:03.964015+00:00",
           "quote_warning": null
         },
         {
@@ -442,7 +458,7 @@
           "spread": 0.27,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:03:15.574131+00:00",
+          "quote_checked_utc": "2026-12-01T12:14:03.986132+00:00",
           "quote_warning": null
         },
         {
@@ -458,7 +474,7 @@
           "spread": 0.1,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:03:15.592694+00:00",
+          "quote_checked_utc": "2026-12-01T12:14:13.036556+00:00",
           "quote_warning": null
         },
         {
@@ -469,12 +485,12 @@
           "side_source": "marketSides.long.team",
           "type": "Total",
           "line": "Total 2.5",
-          "bid": 0.71,
+          "bid": 0.72,
           "ask": 0.97,
-          "spread": 0.26,
+          "spread": 0.25,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:03:15.612224+00:00",
+          "quote_checked_utc": "2026-12-01T12:14:13.051457+00:00",
           "quote_warning": null
         },
         {
@@ -485,12 +501,12 @@
           "side_source": "marketSides.long.team",
           "type": "Total",
           "line": "Total 2.5",
-          "bid": 0.71,
+          "bid": 0.73,
           "ask": 0.97,
-          "spread": 0.26,
+          "spread": 0.24,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:03:25.665532+00:00",
+          "quote_checked_utc": "2026-12-01T12:14:13.075928+00:00",
           "quote_warning": null
         },
         {
@@ -501,28 +517,12 @@
           "side_source": "marketSides.long.team",
           "type": "Total",
           "line": "Total 5.5",
-          "bid": 0.63,
+          "bid": 0.69,
           "ask": 0.97,
-          "spread": 0.34,
+          "spread": 0.28,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:03:25.682020+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "tsc-nfl-kc-lar-2026-12-03-4q-6pt5",
-          "title": "Over 6.5 4Q",
-          "outcome": "Over",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Total",
-          "line": "Total 6.5",
-          "bid": 0.63,
-          "ask": 0.97,
-          "spread": 0.34,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-01T10:03:25.698034+00:00",
+          "quote_checked_utc": "2026-12-01T12:14:13.087672+00:00",
           "quote_warning": null
         },
         {
@@ -538,7 +538,7 @@
           "spread": 0.06,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:03:25.715322+00:00",
+          "quote_checked_utc": "2026-12-01T12:14:21.124089+00:00",
           "quote_warning": null
         },
         {
@@ -554,23 +554,7 @@
           "spread": 0.08,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:03:35.777713+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-kc-lar-2026-12-03-ratt-blacor-gte12",
-          "title": "Blake Corum 12+ Rush Att",
-          "outcome": "Los Angeles Rams",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "12",
-          "bid": null,
-          "ask": 0.95,
-          "spread": null,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-01T10:03:35.799389+00:00",
+          "quote_checked_utc": "2026-12-01T12:14:21.133317+00:00",
           "quote_warning": null
         },
         {
@@ -586,7 +570,7 @@
           "spread": null,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:03:35.816993+00:00",
+          "quote_checked_utc": "2026-12-01T12:14:31.172893+00:00",
           "quote_warning": null
         },
         {
@@ -602,7 +586,7 @@
           "spread": null,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:03:45.876730+00:00",
+          "quote_checked_utc": "2026-12-01T12:14:31.196867+00:00",
           "quote_warning": null
         },
         {
@@ -618,23 +602,23 @@
           "spread": null,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:03:45.892149+00:00",
+          "quote_checked_utc": "2026-12-01T12:14:31.209381+00:00",
           "quote_warning": null
         },
         {
-          "slug": "astatc-nfl-kc-lar-2026-12-03-recyd-rasric-gte10",
-          "title": "Rashee Rice 10+ Rec Yds",
+          "slug": "astatc-nfl-kc-lar-2026-12-03-rec-xavwor-gte1",
+          "title": "Xavier Worthy 1+ Rec",
           "outcome": "Kansas City Chiefs",
           "side_verified": true,
           "side_source": "marketSides.long.team",
           "type": "Props & other",
-          "line": "10",
-          "bid": 0.74,
+          "line": "1",
+          "bid": 0.51,
           "ask": 0.96,
-          "spread": 0.22,
+          "spread": 0.45,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:03:45.911948+00:00",
+          "quote_checked_utc": "2026-12-01T12:14:31.226604+00:00",
           "quote_warning": null
         },
         {
@@ -650,7 +634,7 @@
           "spread": 0.065,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:03:45.929441+00:00",
+          "quote_checked_utc": "2026-12-01T12:14:39.254118+00:00",
           "quote_warning": null
         },
         {
@@ -666,7 +650,7 @@
           "spread": 0.34,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:03:55.992896+00:00",
+          "quote_checked_utc": "2026-12-01T12:14:47.288468+00:00",
           "quote_warning": null
         },
         {
@@ -682,7 +666,23 @@
           "spread": 0.06,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:03:56.015068+00:00",
+          "quote_checked_utc": "2026-12-01T12:14:47.301253+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "tsc-nfl-kc-lar-2026-12-03-4q-6pt5",
+          "title": "Over 6.5 4Q",
+          "outcome": "Over",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Total",
+          "line": "Total 6.5",
+          "bid": 0.73,
+          "ask": 0.95,
+          "spread": 0.22,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-01T12:14:47.321291+00:00",
           "quote_warning": null
         },
         {
@@ -693,12 +693,28 @@
           "side_source": "marketSides.long.team",
           "type": "Total",
           "line": "Total 27.5",
-          "bid": 0.825,
+          "bid": 0.81,
           "ask": 0.945,
-          "spread": 0.12,
+          "spread": 0.135,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:03:56.036975+00:00",
+          "quote_checked_utc": "2026-12-01T12:14:47.340954+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "astatc-nfl-kc-lar-2026-12-03-ratt-blacor-gte12",
+          "title": "Blake Corum 12+ Rush Att",
+          "outcome": "Los Angeles Rams",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Props & other",
+          "line": "12",
+          "bid": null,
+          "ask": 0.94,
+          "spread": null,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-01T12:14:55.375519+00:00",
           "quote_warning": null
         },
         {
@@ -714,7 +730,7 @@
           "spread": null,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:03:56.052283+00:00",
+          "quote_checked_utc": "2026-12-01T12:14:55.391611+00:00",
           "quote_warning": null
         },
         {
@@ -730,7 +746,7 @@
           "spread": 0.02,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:04:06.116185+00:00",
+          "quote_checked_utc": "2026-12-01T12:14:55.401616+00:00",
           "quote_warning": null
         },
         {
@@ -746,23 +762,7 @@
           "spread": 0.05,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:04:06.132276+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-kc-lar-2026-12-03-rec-josdow-gte2",
-          "title": "Josh Downs 2+ Rec",
-          "outcome": "Kansas City Chiefs",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "2",
-          "bid": 0.69,
-          "ask": 0.92,
-          "spread": 0.23,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-01T10:04:06.145958+00:00",
+          "quote_checked_utc": "2026-12-01T12:15:05.446818+00:00",
           "quote_warning": null
         },
         {
@@ -778,7 +778,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:04:06.163331+00:00",
+          "quote_checked_utc": "2026-12-01T12:15:05.461028+00:00",
           "quote_warning": null
         },
         {
@@ -794,23 +794,23 @@
           "spread": 0.04,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:04:14.204183+00:00",
+          "quote_checked_utc": "2026-12-01T12:15:05.487310+00:00",
           "quote_warning": null
         },
         {
-          "slug": "asc-nfl-kc-lar-2026-12-03-pos-14pt5",
-          "title": "LAR -14.5",
-          "outcome": "Kansas City Chiefs",
+          "slug": "astatc-nfl-kc-lar-2026-12-03-ryd-blacor-gte40",
+          "title": "Blake Corum 40+ Rush Yds",
+          "outcome": "Los Angeles Rams",
           "side_verified": true,
           "side_source": "marketSides.long.team",
-          "type": "Spread",
-          "line": "Handicap 14.5 (check sign)",
-          "bid": 0.895,
+          "type": "Props & other",
+          "line": "40",
+          "bid": 0.57,
           "ask": 0.91,
-          "spread": 0.015,
+          "spread": 0.34,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:04:14.220553+00:00",
+          "quote_checked_utc": "2026-12-01T12:15:05.509862+00:00",
           "quote_warning": null
         },
         {
@@ -826,7 +826,23 @@
           "spread": 0.31,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:04:14.236726+00:00",
+          "quote_checked_utc": "2026-12-01T12:15:13.538487+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "asc-nfl-kc-lar-2026-12-03-pos-14pt5",
+          "title": "LAR -14.5",
+          "outcome": "Kansas City Chiefs",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Spread",
+          "line": "Handicap 14.5 (check sign)",
+          "bid": 0.89,
+          "ask": 0.905,
+          "spread": 0.015,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-01T12:15:13.555424+00:00",
           "quote_warning": null
         },
         {
@@ -842,7 +858,7 @@
           "spread": 0.18,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:04:24.293518+00:00",
+          "quote_checked_utc": "2026-12-01T12:15:13.564177+00:00",
           "quote_warning": null
         },
         {
@@ -858,7 +874,7 @@
           "spread": 0.015,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:04:24.310833+00:00",
+          "quote_checked_utc": "2026-12-01T12:15:21.596893+00:00",
           "quote_warning": null
         },
         {
@@ -874,23 +890,7 @@
           "spread": 0.04,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:04:24.329291+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-kc-lar-2026-12-03-pyd-patmah-gte175",
-          "title": "Patrick Mahomes 175+ Pass Yds",
-          "outcome": "Kansas City Chiefs",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "175",
-          "bid": 0.64,
-          "ask": 0.89,
-          "spread": 0.25,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-01T10:04:24.342680+00:00",
+          "quote_checked_utc": "2026-12-01T12:15:21.615454+00:00",
           "quote_warning": null
         },
         {
@@ -906,7 +906,7 @@
           "spread": null,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:04:32.384698+00:00",
+          "quote_checked_utc": "2026-12-01T12:15:21.632396+00:00",
           "quote_warning": null
         },
         {
@@ -922,7 +922,23 @@
           "spread": 0.17,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:04:32.405614+00:00",
+          "quote_checked_utc": "2026-12-01T12:15:31.676475+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "astatc-nfl-kc-lar-2026-12-03-recyd-trakel-gte20",
+          "title": "Travis Kelce 20+ Rec Yds",
+          "outcome": "Kansas City Chiefs",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Props & other",
+          "line": "20",
+          "bid": 0.72,
+          "ask": 0.89,
+          "spread": 0.17,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-01T12:15:31.691948+00:00",
           "quote_warning": null
         },
         {
@@ -938,7 +954,7 @@
           "spread": 0.04,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:04:42.460441+00:00",
+          "quote_checked_utc": "2026-12-01T12:15:31.715782+00:00",
           "quote_warning": null
         },
         {
@@ -949,29 +965,45 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap 8.5 (check sign)",
-          "bid": 0.81,
+          "bid": 0.82,
           "ask": 0.88,
-          "spread": 0.07,
+          "spread": 0.06,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:04:42.477147+00:00",
+          "quote_checked_utc": "2026-12-01T12:15:41.767546+00:00",
           "quote_warning": null
         },
         {
-          "slug": "astatc-nfl-kc-lar-2026-12-03-recyd-trakel-gte20",
-          "title": "Travis Kelce 20+ Rec Yds",
+          "slug": "astatc-nfl-kc-lar-2026-12-03-pyd-patmah-gte175",
+          "title": "Patrick Mahomes 175+ Pass Yds",
           "outcome": "Kansas City Chiefs",
           "side_verified": true,
           "side_source": "marketSides.long.team",
           "type": "Props & other",
-          "line": "20",
-          "bid": 0.72,
+          "line": "175",
+          "bid": 0.73,
           "ask": 0.88,
-          "spread": 0.16,
+          "spread": 0.15,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:04:42.503755+00:00",
+          "quote_checked_utc": "2026-12-01T12:15:41.789384+00:00",
           "quote_warning": null
+        },
+        {
+          "slug": "astatc-nfl-kc-lar-2026-12-03-rec-josdow-gte2",
+          "title": "Josh Downs 2+ Rec",
+          "outcome": "Kansas City Chiefs",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Props & other",
+          "line": "2",
+          "bid": null,
+          "ask": null,
+          "spread": null,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-01T12:15:41.809237+00:00",
+          "quote_warning": "Quote unavailable: <!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class"
         },
         {
           "slug": "tsc-nfl-kc-lar-2026-12-03-tt-kc-13pt5",
@@ -986,7 +1018,7 @@
           "spread": 0.05,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:04:42.516160+00:00",
+          "quote_checked_utc": "2026-12-01T12:15:51.854439+00:00",
           "quote_warning": null
         },
         {
@@ -1002,7 +1034,7 @@
           "spread": 0.31,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:04:52.574140+00:00",
+          "quote_checked_utc": "2026-12-01T12:15:51.869336+00:00",
           "quote_warning": null
         },
         {
@@ -1018,7 +1050,7 @@
           "spread": 0.06,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:04:52.589216+00:00",
+          "quote_checked_utc": "2026-12-01T12:15:51.888012+00:00",
           "quote_warning": null
         },
         {
@@ -1034,7 +1066,7 @@
           "spread": 0.04,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:05:02.646837+00:00",
+          "quote_checked_utc": "2026-12-01T12:15:51.901965+00:00",
           "quote_warning": null
         },
         {
@@ -1045,12 +1077,28 @@
           "side_source": "marketSides.long.team",
           "type": "Total",
           "line": "Total 30.5",
-          "bid": 0.79,
+          "bid": 0.795,
           "ask": 0.87,
-          "spread": 0.08,
+          "spread": 0.075,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:05:02.677547+00:00",
+          "quote_checked_utc": "2026-12-01T12:16:01.937837+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "asc-nfl-kc-lar-2026-12-03-2h-pos-7pt5",
+          "title": "LAR -7.5 2H",
+          "outcome": "Kansas City Chiefs",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Spread",
+          "line": "Handicap 7.5 (check sign)",
+          "bid": 0.81,
+          "ask": 0.86,
+          "spread": 0.05,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-01T12:16:01.950535+00:00",
           "quote_warning": null
         },
         {
@@ -1061,12 +1109,12 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap 10.5 (check sign)",
-          "bid": 0.845,
-          "ask": 0.865,
-          "spread": 0.02,
+          "bid": 0.85,
+          "ask": 0.86,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:05:02.698240+00:00",
+          "quote_checked_utc": "2026-12-01T12:16:01.963322+00:00",
           "quote_warning": null
         },
         {
@@ -1077,12 +1125,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "150",
-          "bid": 0.74,
+          "bid": 0.65,
           "ask": 0.86,
-          "spread": 0.12,
+          "spread": 0.21,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:05:02.714960+00:00",
+          "quote_checked_utc": "2026-12-01T12:16:12.009581+00:00",
           "quote_warning": null
         },
         {
@@ -1098,7 +1146,7 @@
           "spread": 0.04,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:05:10.758348+00:00",
+          "quote_checked_utc": "2026-12-01T12:16:12.029829+00:00",
           "quote_warning": null
         },
         {
@@ -1114,39 +1162,7 @@
           "spread": 0.04,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:05:18.802776+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "asc-nfl-kc-lar-2026-12-03-2h-pos-7pt5",
-          "title": "LAR -7.5 2H",
-          "outcome": "Kansas City Chiefs",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Spread",
-          "line": "Handicap 7.5 (check sign)",
-          "bid": 0.81,
-          "ask": 0.85,
-          "spread": 0.04,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-01T10:05:18.817547+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-kc-lar-2026-12-03-rec-konmum-gte3",
-          "title": "Konata Mumpfield 3+ Rec",
-          "outcome": "Los Angeles Rams",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "3",
-          "bid": 0.68,
-          "ask": 0.85,
-          "spread": 0.17,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-01T10:05:18.835971+00:00",
+          "quote_checked_utc": "2026-12-01T12:16:12.046810+00:00",
           "quote_warning": null
         },
         {
@@ -1162,7 +1178,7 @@
           "spread": 0.37,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:05:18.850315+00:00",
+          "quote_checked_utc": "2026-12-01T12:16:22.094616+00:00",
           "quote_warning": null
         },
         {
@@ -1173,12 +1189,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "20",
-          "bid": 0.69,
+          "bid": 0.71,
           "ask": 0.85,
-          "spread": 0.16,
+          "spread": 0.14,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:05:28.908254+00:00",
+          "quote_checked_utc": "2026-12-01T12:16:22.108616+00:00",
           "quote_warning": null
         },
         {
@@ -1189,12 +1205,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "40",
-          "bid": 0.61,
+          "bid": null,
           "ask": 0.85,
-          "spread": 0.24,
+          "spread": null,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:05:28.924434+00:00",
+          "quote_checked_utc": "2026-12-01T12:16:22.122937+00:00",
           "quote_warning": null
         },
         {
@@ -1210,7 +1226,7 @@
           "spread": 0.17,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:05:28.940685+00:00",
+          "quote_checked_utc": "2026-12-01T12:16:32.168921+00:00",
           "quote_warning": null
         },
         {
@@ -1221,12 +1237,28 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "28",
-          "bid": 0.41,
+          "bid": 0.4,
           "ask": 0.84,
-          "spread": 0.43,
+          "spread": 0.44,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:05:28.957105+00:00",
+          "quote_checked_utc": "2026-12-01T12:16:32.186948+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "astatc-nfl-kc-lar-2026-12-03-rec-konmum-gte3",
+          "title": "Konata Mumpfield 3+ Rec",
+          "outcome": "Los Angeles Rams",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Props & other",
+          "line": "3",
+          "bid": 0.66,
+          "ask": 0.84,
+          "spread": 0.18,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-01T12:16:32.206019+00:00",
           "quote_warning": null
         },
         {
@@ -1237,60 +1269,28 @@
           "side_source": "marketSides.long.team",
           "type": "Total",
           "line": "Total 14.5",
-          "bid": 0.82,
+          "bid": 0.83,
           "ask": 0.84,
-          "spread": 0.02,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-01T10:05:39.013179+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "asc-nfl-kc-lar-2026-12-03-pos-8pt5",
-          "title": "LAR -8.5",
-          "outcome": "Kansas City Chiefs",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Spread",
-          "line": "Handicap 8.5 (check sign)",
-          "bid": 0.81,
-          "ask": 0.84,
-          "spread": 0.03,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-01T10:05:39.030116+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "asc-nfl-kc-lar-2026-12-03-pos-9pt5",
-          "title": "LAR -9.5",
-          "outcome": "Kansas City Chiefs",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Spread",
-          "line": "Handicap 9.5 (check sign)",
-          "bid": 0.82,
-          "ask": 0.83,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:05:39.046301+00:00",
+          "quote_checked_utc": "2026-12-01T12:16:42.256103+00:00",
           "quote_warning": null
         },
         {
-          "slug": "astatc-nfl-kc-lar-2026-12-03-ptd-patmah-gte1",
-          "title": "Patrick Mahomes 1+ Pass TD",
-          "outcome": "Kansas City Chiefs",
+          "slug": "tsc-nfl-kc-lar-2026-12-03-total-32pt5",
+          "title": "Over 32.5 points",
+          "outcome": "Over",
           "side_verified": true,
           "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "1",
-          "bid": 0.8,
-          "ask": 0.83,
-          "spread": 0.03,
+          "type": "Total",
+          "line": "Total 32.5",
+          "bid": 0.815,
+          "ask": 0.835,
+          "spread": 0.02,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-01T10:05:39.068576+00:00",
+          "quote_checked_utc": "2026-12-01T12:16:42.269009+00:00",
           "quote_warning": null
         }
       ],
