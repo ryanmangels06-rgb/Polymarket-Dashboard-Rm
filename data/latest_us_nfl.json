@@ -1,7 +1,7 @@
 {
   "source": "Polymarket US (polymarket.us) \u2014 official public SDK",
   "exchange": "polymarket_us",
-  "fetched_utc": "2026-12-05T23:49:34.890075+00:00",
+  "fetched_utc": "2026-12-06T00:34:24.426557+00:00",
   "quote_count": 80,
   "games_count": 1,
   "events_considered": 6,
@@ -26,7 +26,7 @@
           "spread": 0.0025,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:08.605672+00:00",
+          "quote_checked_utc": "2026-12-06T00:30:52.899679+00:00",
           "quote_warning": null
         },
         {
@@ -42,7 +42,7 @@
           "spread": 0.05,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:08.621061+00:00",
+          "quote_checked_utc": "2026-12-06T00:30:52.915467+00:00",
           "quote_warning": null
         },
         {
@@ -58,7 +58,7 @@
           "spread": 0.04,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:08.634978+00:00",
+          "quote_checked_utc": "2026-12-06T00:30:52.966670+00:00",
           "quote_warning": null
         },
         {
@@ -74,7 +74,7 @@
           "spread": 0.06,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:08.648660+00:00",
+          "quote_checked_utc": "2026-12-06T00:30:53.086634+00:00",
           "quote_warning": null
         },
         {
@@ -90,7 +90,7 @@
           "spread": 0.06,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:08.662898+00:00",
+          "quote_checked_utc": "2026-12-06T00:30:53.135499+00:00",
           "quote_warning": null
         },
         {
@@ -106,7 +106,7 @@
           "spread": 0.05,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:08.678586+00:00",
+          "quote_checked_utc": "2026-12-06T00:30:53.183422+00:00",
           "quote_warning": null
         },
         {
@@ -122,7 +122,7 @@
           "spread": 0.04,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:18.740924+00:00",
+          "quote_checked_utc": "2026-12-06T00:31:03.298437+00:00",
           "quote_warning": null
         },
         {
@@ -138,7 +138,7 @@
           "spread": 0.06,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:18.758639+00:00",
+          "quote_checked_utc": "2026-12-06T00:31:03.353517+00:00",
           "quote_warning": null
         },
         {
@@ -154,7 +154,7 @@
           "spread": 0.06,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:18.778218+00:00",
+          "quote_checked_utc": "2026-12-06T00:31:11.452104+00:00",
           "quote_warning": null
         },
         {
@@ -165,12 +165,12 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap 14.5 (check sign)",
-          "bid": 0.95,
+          "bid": 0.945,
           "ask": 0.99,
-          "spread": 0.04,
+          "spread": 0.045,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:18.796491+00:00",
+          "quote_checked_utc": "2026-12-06T00:31:11.516492+00:00",
           "quote_warning": null
         },
         {
@@ -186,7 +186,7 @@
           "spread": 0.055,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:28.853749+00:00",
+          "quote_checked_utc": "2026-12-06T00:31:11.576608+00:00",
           "quote_warning": null
         },
         {
@@ -202,7 +202,7 @@
           "spread": 0.055,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:28.872686+00:00",
+          "quote_checked_utc": "2026-12-06T00:31:11.630912+00:00",
           "quote_warning": null
         },
         {
@@ -218,7 +218,7 @@
           "spread": 0.055,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:28.892229+00:00",
+          "quote_checked_utc": "2026-12-06T00:31:19.737037+00:00",
           "quote_warning": null
         },
         {
@@ -234,7 +234,7 @@
           "spread": 0.055,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:28.911525+00:00",
+          "quote_checked_utc": "2026-12-06T00:31:27.830233+00:00",
           "quote_warning": null
         },
         {
@@ -250,7 +250,7 @@
           "spread": 0.35,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:28.930383+00:00",
+          "quote_checked_utc": "2026-12-06T00:31:27.886797+00:00",
           "quote_warning": null
         },
         {
@@ -266,23 +266,7 @@
           "spread": 0.13,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:38.984320+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "asc-nfl-cin-cle-2026-12-06-pos-13pt5",
-          "title": "CLE -13.5",
-          "outcome": "Cincinnati Bengals",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Spread",
-          "line": "Handicap 13.5 (check sign)",
-          "bid": 0.94,
-          "ask": 0.975,
-          "spread": 0.035,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:39.001927+00:00",
+          "quote_checked_utc": "2026-12-06T00:31:27.933237+00:00",
           "quote_warning": null
         },
         {
@@ -298,7 +282,23 @@
           "spread": 0.04,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:39.014988+00:00",
+          "quote_checked_utc": "2026-12-06T00:31:27.992737+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "asc-nfl-cin-cle-2026-12-06-1h-pos-10pt5",
+          "title": "CLE -10.5 1H",
+          "outcome": "Cincinnati Bengals",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Spread",
+          "line": "Handicap 10.5 (check sign)",
+          "bid": 0.93,
+          "ask": 0.97,
+          "spread": 0.04,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-06T00:31:36.076947+00:00",
           "quote_warning": null
         },
         {
@@ -314,7 +314,23 @@
           "spread": 0.05,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:39.028896+00:00",
+          "quote_checked_utc": "2026-12-06T00:31:36.135916+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "asc-nfl-cin-cle-2026-12-06-pos-13pt5",
+          "title": "CLE -13.5",
+          "outcome": "Cincinnati Bengals",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Spread",
+          "line": "Handicap 13.5 (check sign)",
+          "bid": 0.94,
+          "ask": 0.97,
+          "spread": 0.03,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-06T00:31:36.196098+00:00",
           "quote_warning": null
         },
         {
@@ -330,7 +346,7 @@
           "spread": 0.31,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:39.048264+00:00",
+          "quote_checked_utc": "2026-12-06T00:31:36.248457+00:00",
           "quote_warning": null
         },
         {
@@ -346,23 +362,7 @@
           "spread": 0.2,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:49.107187+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "asc-nfl-cin-cle-2026-12-06-1h-pos-10pt5",
-          "title": "CLE -10.5 1H",
-          "outcome": "Cincinnati Bengals",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Spread",
-          "line": "Handicap 10.5 (check sign)",
-          "bid": 0.92,
-          "ask": 0.96,
-          "spread": 0.04,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:49.129005+00:00",
+          "quote_checked_utc": "2026-12-06T00:31:44.340756+00:00",
           "quote_warning": null
         },
         {
@@ -378,7 +378,7 @@
           "spread": 0.06,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:49.151294+00:00",
+          "quote_checked_utc": "2026-12-06T00:31:44.402091+00:00",
           "quote_warning": null
         },
         {
@@ -394,7 +394,7 @@
           "spread": 0.03,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:49.167428+00:00",
+          "quote_checked_utc": "2026-12-06T00:31:44.449989+00:00",
           "quote_warning": null
         },
         {
@@ -410,23 +410,7 @@
           "spread": 0.22,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:49.188077+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "asc-nfl-cin-cle-2026-12-06-1h-pos-9pt5",
-          "title": "CLE -9.5 1H",
-          "outcome": "Cincinnati Bengals",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Spread",
-          "line": "Handicap 9.5 (check sign)",
-          "bid": 0.91,
-          "ask": 0.95,
-          "spread": 0.04,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:57.237435+00:00",
+          "quote_checked_utc": "2026-12-06T00:31:52.534763+00:00",
           "quote_warning": null
         },
         {
@@ -442,7 +426,7 @@
           "spread": 0.05,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:57.254968+00:00",
+          "quote_checked_utc": "2026-12-06T00:31:52.589582+00:00",
           "quote_warning": null
         },
         {
@@ -458,7 +442,7 @@
           "spread": 0.04,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:57.272338+00:00",
+          "quote_checked_utc": "2026-12-06T00:31:52.644044+00:00",
           "quote_warning": null
         },
         {
@@ -474,7 +458,23 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:46:57.286783+00:00",
+          "quote_checked_utc": "2026-12-06T00:32:00.734687+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "asc-nfl-cin-cle-2026-12-06-1h-pos-9pt5",
+          "title": "CLE -9.5 1H",
+          "outcome": "Cincinnati Bengals",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Spread",
+          "line": "Handicap 9.5 (check sign)",
+          "bid": 0.91,
+          "ask": 0.94,
+          "spread": 0.03,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-06T00:32:00.789737+00:00",
           "quote_warning": null
         },
         {
@@ -490,7 +490,7 @@
           "spread": 0.06,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:47:05.335354+00:00",
+          "quote_checked_utc": "2026-12-06T00:32:08.874239+00:00",
           "quote_warning": null
         },
         {
@@ -501,12 +501,12 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap 7.5 (check sign)",
-          "bid": 0.925,
-          "ask": 0.94,
+          "bid": 0.92,
+          "ask": 0.935,
           "spread": 0.015,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:47:05.358725+00:00",
+          "quote_checked_utc": "2026-12-06T00:32:08.930976+00:00",
           "quote_warning": null
         },
         {
@@ -522,7 +522,7 @@
           "spread": 0.04,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:47:05.377366+00:00",
+          "quote_checked_utc": "2026-12-06T00:32:08.992993+00:00",
           "quote_warning": null
         },
         {
@@ -538,7 +538,7 @@
           "spread": 0.04,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:47:13.423965+00:00",
+          "quote_checked_utc": "2026-12-06T00:32:17.085790+00:00",
           "quote_warning": null
         },
         {
@@ -554,7 +554,7 @@
           "spread": 0.06,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:47:13.444390+00:00",
+          "quote_checked_utc": "2026-12-06T00:32:17.146485+00:00",
           "quote_warning": null
         },
         {
@@ -566,27 +566,27 @@
           "type": "Total",
           "line": "Total 24.5",
           "bid": 0.91,
-          "ask": 0.93,
-          "spread": 0.02,
+          "ask": 0.925,
+          "spread": 0.015,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:47:13.461548+00:00",
+          "quote_checked_utc": "2026-12-06T00:32:17.210019+00:00",
           "quote_warning": null
         },
         {
-          "slug": "astatc-nfl-cin-cle-2026-12-06-pyd-joebur-gte150",
-          "title": "Joe Burrow 150+ Pass Yds",
+          "slug": "astatc-nfl-cin-cle-2026-12-06-ryd-samaper-gte10",
+          "title": "Samaje Perine 10+ Rush Yds",
           "outcome": "Cincinnati Bengals",
           "side_verified": true,
           "side_source": "marketSides.long.team",
           "type": "Props & other",
-          "line": "150",
-          "bid": 0.8,
+          "line": "10",
+          "bid": 0.84,
           "ask": 0.92,
-          "spread": 0.12,
+          "spread": 0.08,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:47:23.518040+00:00",
+          "quote_checked_utc": "2026-12-06T00:32:17.268754+00:00",
           "quote_warning": null
         },
         {
@@ -602,39 +602,23 @@
           "spread": 0.05,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:47:23.533588+00:00",
+          "quote_checked_utc": "2026-12-06T00:32:27.377296+00:00",
           "quote_warning": null
         },
         {
-          "slug": "astatc-nfl-cin-cle-2026-12-06-pcmp-joebur-gte22",
-          "title": "Joe Burrow 22+ Pass Comp",
+          "slug": "astatc-nfl-cin-cle-2026-12-06-pyd-joebur-gte150",
+          "title": "Joe Burrow 150+ Pass Yds",
           "outcome": "Cincinnati Bengals",
           "side_verified": true,
           "side_source": "marketSides.long.team",
           "type": "Props & other",
-          "line": "22",
-          "bid": 0.41,
+          "line": "150",
+          "bid": 0.8,
           "ask": 0.91,
-          "spread": 0.5,
+          "spread": 0.11,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:47:23.551820+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-cin-cle-2026-12-06-ryd-samaper-gte10",
-          "title": "Samaje Perine 10+ Rush Yds",
-          "outcome": "Cincinnati Bengals",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "10",
-          "bid": 0.85,
-          "ask": 0.91,
-          "spread": 0.06,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-05T23:47:33.616358+00:00",
+          "quote_checked_utc": "2026-12-06T00:32:27.429688+00:00",
           "quote_warning": null
         },
         {
@@ -650,7 +634,7 @@
           "spread": 0.005,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:47:33.633688+00:00",
+          "quote_checked_utc": "2026-12-06T00:32:27.487937+00:00",
           "quote_warning": null
         },
         {
@@ -666,7 +650,7 @@
           "spread": 0.05,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:47:33.647614+00:00",
+          "quote_checked_utc": "2026-12-06T00:32:27.538743+00:00",
           "quote_warning": null
         },
         {
@@ -682,7 +666,7 @@
           "spread": 0.05,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:47:43.707013+00:00",
+          "quote_checked_utc": "2026-12-06T00:32:35.704578+00:00",
           "quote_warning": null
         },
         {
@@ -698,7 +682,7 @@
           "spread": 0.03,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:47:43.734971+00:00",
+          "quote_checked_utc": "2026-12-06T00:32:35.753797+00:00",
           "quote_warning": null
         },
         {
@@ -714,7 +698,7 @@
           "spread": 0.03,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:47:43.750831+00:00",
+          "quote_checked_utc": "2026-12-06T00:32:35.807481+00:00",
           "quote_warning": null
         },
         {
@@ -730,7 +714,23 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:47:53.812678+00:00",
+          "quote_checked_utc": "2026-12-06T00:32:45.913948+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "astatc-nfl-cin-cle-2026-12-06-ptd-joebur-gte1",
+          "title": "Joe Burrow 1+ Pass TD",
+          "outcome": "Cincinnati Bengals",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Props & other",
+          "line": "1",
+          "bid": 0.85,
+          "ask": 0.88,
+          "spread": 0.03,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-06T00:32:45.969106+00:00",
           "quote_warning": null
         },
         {
@@ -746,7 +746,7 @@
           "spread": 0.03,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:47:53.830055+00:00",
+          "quote_checked_utc": "2026-12-06T00:32:46.022270+00:00",
           "quote_warning": null
         },
         {
@@ -757,28 +757,12 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap 4.5 (check sign)",
-          "bid": null,
-          "ask": null,
-          "spread": null,
+          "bid": 0.855,
+          "ask": 0.87,
+          "spread": 0.015,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:47:53.868363+00:00",
-          "quote_warning": "Quote unavailable: <!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class"
-        },
-        {
-          "slug": "astatc-nfl-cin-cle-2026-12-06-ptd-joebur-gte1",
-          "title": "Joe Burrow 1+ Pass TD",
-          "outcome": "Cincinnati Bengals",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "1",
-          "bid": 0.86,
-          "ask": 0.88,
-          "spread": 0.02,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-05T23:48:01.922546+00:00",
+          "quote_checked_utc": "2026-12-06T00:32:46.077169+00:00",
           "quote_warning": null
         },
         {
@@ -794,7 +778,7 @@
           "spread": 0.09,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:48:03.948784+00:00",
+          "quote_checked_utc": "2026-12-06T00:32:56.174602+00:00",
           "quote_warning": null
         },
         {
@@ -810,7 +794,7 @@
           "spread": 0.08,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:48:03.968328+00:00",
+          "quote_checked_utc": "2026-12-06T00:32:56.228951+00:00",
           "quote_warning": null
         },
         {
@@ -826,7 +810,7 @@
           "spread": 0.015,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:48:04.000681+00:00",
+          "quote_checked_utc": "2026-12-06T00:32:56.284080+00:00",
           "quote_warning": null
         },
         {
@@ -842,7 +826,7 @@
           "spread": 0.05,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:48:04.014151+00:00",
+          "quote_checked_utc": "2026-12-06T00:32:56.343552+00:00",
           "quote_warning": null
         },
         {
@@ -858,7 +842,7 @@
           "spread": 0.11,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:48:14.072384+00:00",
+          "quote_checked_utc": "2026-12-06T00:33:04.431314+00:00",
           "quote_warning": null
         },
         {
@@ -874,7 +858,7 @@
           "spread": 0.04,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:48:14.092560+00:00",
+          "quote_checked_utc": "2026-12-06T00:33:04.489669+00:00",
           "quote_warning": null
         },
         {
@@ -890,7 +874,7 @@
           "spread": 0.015,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:48:14.110145+00:00",
+          "quote_checked_utc": "2026-12-06T00:33:04.549761+00:00",
           "quote_warning": null
         },
         {
@@ -906,23 +890,7 @@
           "spread": 0.03,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:48:22.150099+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-cin-cle-2026-12-06-pyd-joebur-gte175",
-          "title": "Joe Burrow 175+ Pass Yds",
-          "outcome": "Cincinnati Bengals",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "175",
-          "bid": 0.82,
-          "ask": 0.84,
-          "spread": 0.02,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-05T23:48:22.166308+00:00",
+          "quote_checked_utc": "2026-12-06T00:33:14.645922+00:00",
           "quote_warning": null
         },
         {
@@ -938,7 +906,7 @@
           "spread": 0.12,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:48:22.179319+00:00",
+          "quote_checked_utc": "2026-12-06T00:33:14.707084+00:00",
           "quote_warning": null
         },
         {
@@ -954,23 +922,23 @@
           "spread": 0.05,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:48:32.235879+00:00",
+          "quote_checked_utc": "2026-12-06T00:33:14.774278+00:00",
           "quote_warning": null
         },
         {
-          "slug": "astatc-nfl-cin-cle-2026-12-06-pyd-shesan-gte125",
-          "title": "Shedeur Sanders 125+ Pass Yds",
-          "outcome": "Cleveland Browns",
+          "slug": "astatc-nfl-cin-cle-2026-12-06-pyd-joebur-gte175",
+          "title": "Joe Burrow 175+ Pass Yds",
+          "outcome": "Cincinnati Bengals",
           "side_verified": true,
           "side_source": "marketSides.long.team",
           "type": "Props & other",
-          "line": "125",
-          "bid": 0.74,
+          "line": "175",
+          "bid": 0.82,
           "ask": 0.83,
-          "spread": 0.09,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:48:32.253777+00:00",
+          "quote_checked_utc": "2026-12-06T00:33:14.830489+00:00",
           "quote_warning": null
         },
         {
@@ -986,7 +954,7 @@
           "spread": 0.16,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:48:32.272215+00:00",
+          "quote_checked_utc": "2026-12-06T00:33:24.924769+00:00",
           "quote_warning": null
         },
         {
@@ -1002,7 +970,7 @@
           "spread": 0.04,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:48:40.319064+00:00",
+          "quote_checked_utc": "2026-12-06T00:33:24.982942+00:00",
           "quote_warning": null
         },
         {
@@ -1018,7 +986,7 @@
           "spread": 0.05,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:48:40.337646+00:00",
+          "quote_checked_utc": "2026-12-06T00:33:25.035790+00:00",
           "quote_warning": null
         },
         {
@@ -1034,7 +1002,23 @@
           "spread": 0.04,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:48:50.390137+00:00",
+          "quote_checked_utc": "2026-12-06T00:33:35.137194+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "astatc-nfl-cin-cle-2026-12-06-pyd-shesan-gte125",
+          "title": "Shedeur Sanders 125+ Pass Yds",
+          "outcome": "Cleveland Browns",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Props & other",
+          "line": "125",
+          "bid": 0.76,
+          "ask": 0.81,
+          "spread": 0.05,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-06T00:33:35.197234+00:00",
           "quote_warning": null
         },
         {
@@ -1050,7 +1034,7 @@
           "spread": 0.015,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:48:50.417653+00:00",
+          "quote_checked_utc": "2026-12-06T00:33:35.264524+00:00",
           "quote_warning": null
         },
         {
@@ -1066,7 +1050,7 @@
           "spread": 0.03,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:48:50.433945+00:00",
+          "quote_checked_utc": "2026-12-06T00:33:35.327703+00:00",
           "quote_warning": null
         },
         {
@@ -1082,7 +1066,7 @@
           "spread": 0.015,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:48:58.478716+00:00",
+          "quote_checked_utc": "2026-12-06T00:33:43.412803+00:00",
           "quote_warning": null
         },
         {
@@ -1098,7 +1082,7 @@
           "spread": 0.06,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:48:58.491315+00:00",
+          "quote_checked_utc": "2026-12-06T00:33:43.470857+00:00",
           "quote_warning": null
         },
         {
@@ -1114,7 +1098,7 @@
           "spread": 0.03,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:49:06.542458+00:00",
+          "quote_checked_utc": "2026-12-06T00:33:43.526273+00:00",
           "quote_warning": null
         },
         {
@@ -1130,7 +1114,7 @@
           "spread": 0.04,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:49:06.563984+00:00",
+          "quote_checked_utc": "2026-12-06T00:33:53.629683+00:00",
           "quote_warning": null
         },
         {
@@ -1146,7 +1130,7 @@
           "spread": 0.16,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:49:06.585054+00:00",
+          "quote_checked_utc": "2026-12-06T00:33:53.680448+00:00",
           "quote_warning": null
         },
         {
@@ -1162,7 +1146,7 @@
           "spread": 0.19,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:49:16.649749+00:00",
+          "quote_checked_utc": "2026-12-06T00:33:53.730063+00:00",
           "quote_warning": null
         },
         {
@@ -1178,7 +1162,7 @@
           "spread": 0.17,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:49:16.669052+00:00",
+          "quote_checked_utc": "2026-12-06T00:34:03.822873+00:00",
           "quote_warning": null
         },
         {
@@ -1194,7 +1178,7 @@
           "spread": 0.015,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:49:16.688831+00:00",
+          "quote_checked_utc": "2026-12-06T00:34:03.876142+00:00",
           "quote_warning": null
         },
         {
@@ -1210,7 +1194,7 @@
           "spread": 0.06,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:49:16.704783+00:00",
+          "quote_checked_utc": "2026-12-06T00:34:03.952207+00:00",
           "quote_warning": null
         },
         {
@@ -1226,7 +1210,23 @@
           "spread": 0.1,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:49:26.762571+00:00",
+          "quote_checked_utc": "2026-12-06T00:34:14.053865+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "astatc-nfl-cin-cle-2026-12-06-rec-jacend-gte1",
+          "title": "Jack Endries 1+ Rec",
+          "outcome": "Cincinnati Bengals",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Props & other",
+          "line": "1",
+          "bid": 0.69,
+          "ask": 0.78,
+          "spread": 0.09,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-06T00:34:14.116857+00:00",
           "quote_warning": null
         },
         {
@@ -1237,12 +1237,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "20",
-          "bid": 0.73,
+          "bid": 0.76,
           "ask": 0.78,
-          "spread": 0.05,
+          "spread": 0.02,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:49:26.781153+00:00",
+          "quote_checked_utc": "2026-12-06T00:34:14.175684+00:00",
           "quote_warning": null
         },
         {
@@ -1258,7 +1258,7 @@
           "spread": 0.02,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:49:26.810838+00:00",
+          "quote_checked_utc": "2026-12-06T00:34:14.227542+00:00",
           "quote_warning": null
         },
         {
@@ -1274,7 +1274,7 @@
           "spread": 0.03,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:49:26.828059+00:00",
+          "quote_checked_utc": "2026-12-06T00:34:24.319852+00:00",
           "quote_warning": null
         },
         {
@@ -1290,7 +1290,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-05T23:49:34.870881+00:00",
+          "quote_checked_utc": "2026-12-06T00:34:24.375182+00:00",
           "quote_warning": null
         }
       ],
