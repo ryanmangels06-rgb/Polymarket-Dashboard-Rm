@@ -1,7 +1,7 @@
 {
   "source": "Polymarket US (polymarket.us) \u2014 official public SDK",
   "exchange": "polymarket_us",
-  "fetched_utc": "2026-12-08T17:30:58.532514+00:00",
+  "fetched_utc": "2026-12-08T18:26:25.645894+00:00",
   "quote_count": 80,
   "games_count": 1,
   "events_considered": 6,
@@ -26,7 +26,7 @@
           "spread": 0.0025,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:27:32.877766+00:00",
+          "quote_checked_utc": "2026-12-08T18:22:45.987630+00:00",
           "quote_warning": null
         },
         {
@@ -42,7 +42,7 @@
           "spread": 0.06,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:27:33.038448+00:00",
+          "quote_checked_utc": "2026-12-08T18:22:46.000493+00:00",
           "quote_warning": null
         },
         {
@@ -58,7 +58,7 @@
           "spread": 0.05,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:27:33.185087+00:00",
+          "quote_checked_utc": "2026-12-08T18:22:46.087540+00:00",
           "quote_warning": null
         },
         {
@@ -74,7 +74,7 @@
           "spread": 0.06,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:27:33.432799+00:00",
+          "quote_checked_utc": "2026-12-08T18:22:46.171211+00:00",
           "quote_warning": null
         },
         {
@@ -90,7 +90,7 @@
           "spread": 0.06,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:27:33.574576+00:00",
+          "quote_checked_utc": "2026-12-08T18:22:46.294784+00:00",
           "quote_warning": null
         },
         {
@@ -106,7 +106,7 @@
           "spread": 0.05,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:27:33.704420+00:00",
+          "quote_checked_utc": "2026-12-08T18:22:46.425142+00:00",
           "quote_warning": null
         },
         {
@@ -117,12 +117,12 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap 16.5 (check sign)",
-          "bid": 0.93,
+          "bid": 0.94,
           "ask": 0.99,
-          "spread": 0.06,
+          "spread": 0.05,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:27:43.821104+00:00",
+          "quote_checked_utc": "2026-12-08T18:22:56.593372+00:00",
           "quote_warning": null
         },
         {
@@ -133,12 +133,12 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap 17.5 (check sign)",
-          "bid": 0.905,
+          "bid": 0.91,
           "ask": 0.99,
-          "spread": 0.085,
+          "spread": 0.08,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:27:43.948941+00:00",
+          "quote_checked_utc": "2026-12-08T18:22:56.775110+00:00",
           "quote_warning": null
         },
         {
@@ -154,7 +154,7 @@
           "spread": 0.09,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:27:52.158748+00:00",
+          "quote_checked_utc": "2026-12-08T18:22:56.903316+00:00",
           "quote_warning": null
         },
         {
@@ -170,7 +170,7 @@
           "spread": 0.42,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:27:52.287098+00:00",
+          "quote_checked_utc": "2026-12-08T18:23:07.062557+00:00",
           "quote_warning": null
         },
         {
@@ -181,12 +181,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "10",
-          "bid": 0.68,
+          "bid": 0.73,
           "ask": 0.99,
-          "spread": 0.31,
+          "spread": 0.26,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:27:52.459391+00:00",
+          "quote_checked_utc": "2026-12-08T18:23:07.207498+00:00",
           "quote_warning": null
         },
         {
@@ -197,12 +197,12 @@
           "side_source": "marketSides.long.team",
           "type": "Total",
           "line": "Total 14.5",
-          "bid": 0.885,
+          "bid": 0.905,
           "ask": 0.99,
-          "spread": 0.105,
+          "spread": 0.085,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:27:52.519611+00:00",
+          "quote_checked_utc": "2026-12-08T18:23:07.324498+00:00",
           "quote_warning": null
         },
         {
@@ -213,12 +213,12 @@
           "side_source": "marketSides.long.team",
           "type": "Total",
           "line": "Total 17.5",
-          "bid": 0.885,
+          "bid": 0.905,
           "ask": 0.99,
-          "spread": 0.105,
+          "spread": 0.085,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:28:00.696541+00:00",
+          "quote_checked_utc": "2026-12-08T18:23:07.466108+00:00",
           "quote_warning": null
         },
         {
@@ -229,12 +229,12 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap 16.5 (check sign)",
-          "bid": 0.905,
+          "bid": 0.915,
           "ask": 0.98,
-          "spread": 0.075,
+          "spread": 0.065,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:28:08.800375+00:00",
+          "quote_checked_utc": "2026-12-08T18:23:07.595204+00:00",
           "quote_warning": null
         },
         {
@@ -250,7 +250,7 @@
           "spread": 0.26,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:28:08.944390+00:00",
+          "quote_checked_utc": "2026-12-08T18:23:17.767748+00:00",
           "quote_warning": null
         },
         {
@@ -266,7 +266,23 @@
           "spread": 0.12,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:28:09.248784+00:00",
+          "quote_checked_utc": "2026-12-08T18:23:17.899148+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "astatc-nfl-min-ne-2026-12-10-rec-elirar-gte1",
+          "title": "Eli Raridon 1+ Rec",
+          "outcome": "New England Patriots",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Props & other",
+          "line": "1",
+          "bid": 0.61,
+          "ask": 0.98,
+          "spread": 0.37,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-08T18:23:18.009665+00:00",
           "quote_warning": null
         },
         {
@@ -277,13 +293,13 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "1",
-          "bid": 0.76,
-          "ask": 0.98,
-          "spread": 0.22,
+          "bid": null,
+          "ask": null,
+          "spread": null,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:28:09.271011+00:00",
-          "quote_warning": null
+          "quote_checked_utc": "2026-12-08T18:23:18.152270+00:00",
+          "quote_warning": "Quote unavailable: <!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class"
         },
         {
           "slug": "astatc-nfl-min-ne-2026-12-10-rec-rhaste-gte1",
@@ -298,7 +314,7 @@
           "spread": 0.21,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:28:17.524541+00:00",
+          "quote_checked_utc": "2026-12-08T18:23:28.206258+00:00",
           "quote_warning": null
         },
         {
@@ -314,7 +330,7 @@
           "spread": 0.18,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:28:17.598323+00:00",
+          "quote_checked_utc": "2026-12-08T18:23:28.289318+00:00",
           "quote_warning": null
         },
         {
@@ -330,7 +346,7 @@
           "spread": 0.25,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:28:17.731458+00:00",
+          "quote_checked_utc": "2026-12-08T18:23:28.413356+00:00",
           "quote_warning": null
         },
         {
@@ -346,7 +362,7 @@
           "spread": 0.2,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:28:17.883806+00:00",
+          "quote_checked_utc": "2026-12-08T18:23:28.505024+00:00",
           "quote_warning": null
         },
         {
@@ -362,7 +378,7 @@
           "spread": 0.2,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:28:26.107856+00:00",
+          "quote_checked_utc": "2026-12-08T18:23:28.644737+00:00",
           "quote_warning": null
         },
         {
@@ -373,44 +389,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "20",
-          "bid": 0.78,
-          "ask": 0.98,
-          "spread": 0.2,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-08T17:28:26.249833+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-min-ne-2026-12-10-scrim-aarjon-gte40",
-          "title": "Aaron Jones Sr. 40+ Scrim Yds",
-          "outcome": "Minnesota Vikings",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "40",
-          "bid": 0.64,
-          "ask": 0.98,
-          "spread": 0.34,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-08T17:28:26.400146+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-min-ne-2026-12-10-scrim-rhaste-gte60",
-          "title": "Rhamondre Stevenson 60+ Scrim Yds",
-          "outcome": "New England Patriots",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "60",
           "bid": 0.73,
           "ask": 0.98,
           "spread": 0.25,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:28:26.466835+00:00",
+          "quote_checked_utc": "2026-12-08T18:23:28.768715+00:00",
           "quote_warning": null
         },
         {
@@ -426,7 +410,7 @@
           "spread": 0.16,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:28:36.684436+00:00",
+          "quote_checked_utc": "2026-12-08T18:23:38.908393+00:00",
           "quote_warning": null
         },
         {
@@ -442,7 +426,7 @@
           "spread": 0.045,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:28:36.854459+00:00",
+          "quote_checked_utc": "2026-12-08T18:23:39.057052+00:00",
           "quote_warning": null
         },
         {
@@ -458,7 +442,7 @@
           "spread": 0.18,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:28:37.043397+00:00",
+          "quote_checked_utc": "2026-12-08T18:23:39.211485+00:00",
           "quote_warning": null
         },
         {
@@ -474,7 +458,7 @@
           "spread": 0.075,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:28:37.172280+00:00",
+          "quote_checked_utc": "2026-12-08T18:23:39.327836+00:00",
           "quote_warning": null
         },
         {
@@ -490,7 +474,23 @@
           "spread": 0.06,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:28:47.376926+00:00",
+          "quote_checked_utc": "2026-12-08T18:23:39.453684+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "asc-nfl-min-ne-2026-12-10-1h-pos-10pt5",
+          "title": "NE -10.5 1H",
+          "outcome": "Minnesota Vikings",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Spread",
+          "line": "Handicap 10.5 (check sign)",
+          "bid": 0.91,
+          "ask": 0.96,
+          "spread": 0.05,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-08T18:23:49.587529+00:00",
           "quote_warning": null
         },
         {
@@ -506,7 +506,7 @@
           "spread": 0.045,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:28:47.403130+00:00",
+          "quote_checked_utc": "2026-12-08T18:23:49.674305+00:00",
           "quote_warning": null
         },
         {
@@ -522,7 +522,7 @@
           "spread": 0.3,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:28:47.538941+00:00",
+          "quote_checked_utc": "2026-12-08T18:23:49.794869+00:00",
           "quote_warning": null
         },
         {
@@ -538,7 +538,7 @@
           "spread": 0.29,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:28:47.724377+00:00",
+          "quote_checked_utc": "2026-12-08T18:23:49.933894+00:00",
           "quote_warning": null
         },
         {
@@ -549,28 +549,12 @@
           "side_source": "marketSides.long.team",
           "type": "Total",
           "line": "Total 0.5",
-          "bid": 0.63,
+          "bid": 0.65,
           "ask": 0.96,
-          "spread": 0.33,
+          "spread": 0.31,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:28:57.967215+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "asc-nfl-min-ne-2026-12-10-1h-pos-10pt5",
-          "title": "NE -10.5 1H",
-          "outcome": "Minnesota Vikings",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Spread",
-          "line": "Handicap 10.5 (check sign)",
-          "bid": 0.91,
-          "ask": 0.95,
-          "spread": 0.04,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-08T17:28:58.028008+00:00",
+          "quote_checked_utc": "2026-12-08T18:23:50.059584+00:00",
           "quote_warning": null
         },
         {
@@ -586,7 +570,23 @@
           "spread": 0.04,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:28:58.172579+00:00",
+          "quote_checked_utc": "2026-12-08T18:24:00.215943+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "asc-nfl-min-ne-2026-12-10-1h-pos-9pt5",
+          "title": "NE -9.5 1H",
+          "outcome": "Minnesota Vikings",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Spread",
+          "line": "Handicap 9.5 (check sign)",
+          "bid": 0.88,
+          "ask": 0.94,
+          "spread": 0.06,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-08T18:24:00.324779+00:00",
           "quote_warning": null
         },
         {
@@ -597,12 +597,28 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "4",
-          "bid": 0.91,
+          "bid": 0.76,
           "ask": 0.94,
-          "spread": 0.03,
+          "spread": 0.18,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:28:58.233198+00:00",
+          "quote_checked_utc": "2026-12-08T18:24:00.409973+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "tsc-nfl-min-ne-2026-12-10-2q-3pt5",
+          "title": "Over 3.5 2Q",
+          "outcome": "Over",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Total",
+          "line": "Total 3.5",
+          "bid": 0.84,
+          "ask": 0.94,
+          "spread": 0.1,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-08T18:24:00.543237+00:00",
           "quote_warning": null
         },
         {
@@ -613,12 +629,28 @@
           "side_source": "marketSides.long.team",
           "type": "Total",
           "line": "Total 10.5",
-          "bid": 0.89,
-          "ask": 0.94,
-          "spread": 0.05,
+          "bid": null,
+          "ask": null,
+          "spread": null,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:28:58.415376+00:00",
+          "quote_checked_utc": "2026-12-08T18:24:00.650229+00:00",
+          "quote_warning": "Quote unavailable: <!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class"
+        },
+        {
+          "slug": "tsc-nfl-min-ne-2026-12-10-total-23pt5",
+          "title": "Over 23.5 points",
+          "outcome": "Over",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Total",
+          "line": "Total 23.5",
+          "bid": 0.875,
+          "ask": 0.935,
+          "spread": 0.06,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-08T18:24:10.713071+00:00",
           "quote_warning": null
         },
         {
@@ -634,23 +666,7 @@
           "spread": 0.06,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:29:08.639410+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "asc-nfl-min-ne-2026-12-10-1h-pos-9pt5",
-          "title": "NE -9.5 1H",
-          "outcome": "Minnesota Vikings",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Spread",
-          "line": "Handicap 9.5 (check sign)",
-          "bid": 0.89,
-          "ask": 0.93,
-          "spread": 0.04,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-08T17:29:08.799834+00:00",
+          "quote_checked_utc": "2026-12-08T18:24:20.914365+00:00",
           "quote_warning": null
         },
         {
@@ -666,39 +682,7 @@
           "spread": 0.06,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:29:08.948877+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-min-ne-2026-12-10-rec-elirar-gte1",
-          "title": "Eli Raridon 1+ Rec",
-          "outcome": "New England Patriots",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "1",
-          "bid": 0.49,
-          "ask": 0.93,
-          "spread": 0.44,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-08T17:29:09.124919+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "tsc-nfl-min-ne-2026-12-10-2q-3pt5",
-          "title": "Over 3.5 2Q",
-          "outcome": "Over",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Total",
-          "line": "Total 3.5",
-          "bid": 0.84,
-          "ask": 0.93,
-          "spread": 0.09,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-08T17:29:09.293361+00:00",
+          "quote_checked_utc": "2026-12-08T18:24:21.008539+00:00",
           "quote_warning": null
         },
         {
@@ -709,28 +693,28 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap 10.5 (check sign)",
-          "bid": 0.905,
+          "bid": 0.9,
           "ask": 0.925,
-          "spread": 0.02,
+          "spread": 0.025,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:29:19.441323+00:00",
+          "quote_checked_utc": "2026-12-08T18:24:21.153099+00:00",
           "quote_warning": null
         },
         {
-          "slug": "tsc-nfl-min-ne-2026-12-10-total-23pt5",
-          "title": "Over 23.5 points",
-          "outcome": "Over",
+          "slug": "asc-nfl-min-ne-2026-12-10-1h-pos-7pt5",
+          "title": "NE -7.5 1H",
+          "outcome": "Minnesota Vikings",
           "side_verified": true,
           "side_source": "marketSides.long.team",
-          "type": "Total",
-          "line": "Total 23.5",
-          "bid": 0.87,
-          "ask": 0.925,
-          "spread": 0.055,
+          "type": "Spread",
+          "line": "Handicap 7.5 (check sign)",
+          "bid": 0.86,
+          "ask": 0.92,
+          "spread": 0.06,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:29:19.613436+00:00",
+          "quote_checked_utc": "2026-12-08T18:24:21.204278+00:00",
           "quote_warning": null
         },
         {
@@ -746,7 +730,7 @@
           "spread": 0.06,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:29:19.780496+00:00",
+          "quote_checked_utc": "2026-12-08T18:24:21.292686+00:00",
           "quote_warning": null
         },
         {
@@ -757,12 +741,12 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap 9.5 (check sign)",
-          "bid": 0.88,
+          "bid": 0.885,
           "ask": 0.92,
-          "spread": 0.04,
+          "spread": 0.035,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:29:19.931380+00:00",
+          "quote_checked_utc": "2026-12-08T18:24:31.465403+00:00",
           "quote_warning": null
         },
         {
@@ -778,7 +762,7 @@
           "spread": 0.06,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:29:19.989787+00:00",
+          "quote_checked_utc": "2026-12-08T18:24:41.624902+00:00",
           "quote_warning": null
         },
         {
@@ -794,7 +778,7 @@
           "spread": 0.07,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:29:30.114367+00:00",
+          "quote_checked_utc": "2026-12-08T18:24:41.676730+00:00",
           "quote_warning": null
         },
         {
@@ -810,7 +794,7 @@
           "spread": 0.05,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:29:30.270226+00:00",
+          "quote_checked_utc": "2026-12-08T18:24:41.768342+00:00",
           "quote_warning": null
         },
         {
@@ -826,7 +810,7 @@
           "spread": 0.37,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:29:30.337062+00:00",
+          "quote_checked_utc": "2026-12-08T18:24:41.880076+00:00",
           "quote_warning": null
         },
         {
@@ -842,7 +826,7 @@
           "spread": 0.37,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:29:30.466911+00:00",
+          "quote_checked_utc": "2026-12-08T18:24:42.017209+00:00",
           "quote_warning": null
         },
         {
@@ -853,29 +837,13 @@
           "side_source": "marketSides.long.team",
           "type": "Total",
           "line": "Total 5.5",
-          "bid": null,
-          "ask": null,
-          "spread": null,
+          "bid": 0.57,
+          "ask": 0.92,
+          "spread": 0.35,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:29:30.629412+00:00",
-          "quote_warning": "Quote unavailable: <!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class"
-        },
-        {
-          "slug": "asc-nfl-min-ne-2026-12-10-1h-pos-7pt5",
-          "title": "NE -7.5 1H",
-          "outcome": "Minnesota Vikings",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Spread",
-          "line": "Handicap 7.5 (check sign)",
-          "bid": null,
-          "ask": null,
-          "spread": null,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-08T17:29:40.721645+00:00",
-          "quote_warning": "Quote unavailable: <!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class"
+          "quote_checked_utc": "2026-12-08T18:24:52.198203+00:00",
+          "quote_warning": null
         },
         {
           "slug": "asc-nfl-min-ne-2026-12-10-pos-8pt5",
@@ -885,28 +853,12 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap 8.5 (check sign)",
-          "bid": 0.86,
+          "bid": 0.85,
           "ask": 0.91,
-          "spread": 0.05,
+          "spread": 0.06,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:29:50.801774+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-min-ne-2026-12-10-pcmp-kircou-gte20",
-          "title": "Kirk Cousins 20+ Pass Comp",
-          "outcome": "Minnesota Vikings",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "20",
-          "bid": 0.42,
-          "ask": 0.91,
-          "spread": 0.49,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-08T17:29:50.975670+00:00",
+          "quote_checked_utc": "2026-12-08T18:25:02.357197+00:00",
           "quote_warning": null
         },
         {
@@ -922,23 +874,7 @@
           "spread": 0.28,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:29:51.035056+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-min-ne-2026-12-10-ryd-jormas-gte20",
-          "title": "Jordan Mason 20+ Rush Yds",
-          "outcome": "Minnesota Vikings",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "20",
-          "bid": 0.67,
-          "ask": 0.91,
-          "spread": 0.24,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-08T17:29:51.185184+00:00",
+          "quote_checked_utc": "2026-12-08T18:25:02.495008+00:00",
           "quote_warning": null
         },
         {
@@ -949,12 +885,12 @@
           "side_source": "marketSides.long.team",
           "type": "Total",
           "line": "Total 25.5",
-          "bid": 0.87,
+          "bid": 0.845,
           "ask": 0.91,
-          "spread": 0.04,
+          "spread": 0.065,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:29:51.327768+00:00",
+          "quote_checked_utc": "2026-12-08T18:25:02.581483+00:00",
           "quote_warning": null
         },
         {
@@ -965,44 +901,28 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap 7.5 (check sign)",
-          "bid": 0.84,
+          "bid": 0.85,
           "ask": 0.9,
-          "spread": 0.06,
+          "spread": 0.05,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:29:51.414170+00:00",
+          "quote_checked_utc": "2026-12-08T18:25:02.721195+00:00",
           "quote_warning": null
         },
         {
-          "slug": "astatc-nfl-min-ne-2026-12-10-pyd-tomdev-gte125",
-          "title": "Tommy DeVito 125+ Pass Yds",
-          "outcome": "New England Patriots",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "125",
-          "bid": 0.53,
-          "ask": 0.9,
-          "spread": 0.37,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-08T17:30:01.655322+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-min-ne-2026-12-10-recyd-jusjef-gte40",
-          "title": "Justin Jefferson 40+ Rec Yds",
+          "slug": "astatc-nfl-min-ne-2026-12-10-ryd-jormas-gte20",
+          "title": "Jordan Mason 20+ Rush Yds",
           "outcome": "Minnesota Vikings",
           "side_verified": true,
           "side_source": "marketSides.long.team",
           "type": "Props & other",
-          "line": "40",
-          "bid": 0.72,
+          "line": "20",
+          "bid": 0.78,
           "ask": 0.9,
-          "spread": 0.18,
+          "spread": 0.12,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:30:11.792690+00:00",
+          "quote_checked_utc": "2026-12-08T18:25:02.847626+00:00",
           "quote_warning": null
         },
         {
@@ -1018,7 +938,7 @@
           "spread": 0.42,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:30:11.948888+00:00",
+          "quote_checked_utc": "2026-12-08T18:25:12.906722+00:00",
           "quote_warning": null
         },
         {
@@ -1034,7 +954,39 @@
           "spread": 0.39,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:30:12.107620+00:00",
+          "quote_checked_utc": "2026-12-08T18:25:23.099192+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "astatc-nfl-min-ne-2026-12-10-pyd-tomdev-gte125",
+          "title": "Tommy DeVito 125+ Pass Yds",
+          "outcome": "New England Patriots",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Props & other",
+          "line": "125",
+          "bid": 0.61,
+          "ask": 0.89,
+          "spread": 0.28,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-08T18:25:23.221796+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "astatc-nfl-min-ne-2026-12-10-recyd-jusjef-gte40",
+          "title": "Justin Jefferson 40+ Rec Yds",
+          "outcome": "Minnesota Vikings",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Props & other",
+          "line": "40",
+          "bid": 0.8,
+          "ask": 0.89,
+          "spread": 0.09,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-08T18:25:23.361120+00:00",
           "quote_warning": null
         },
         {
@@ -1050,7 +1002,7 @@
           "spread": 0.06,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:30:12.252502+00:00",
+          "quote_checked_utc": "2026-12-08T18:25:23.488660+00:00",
           "quote_warning": null
         },
         {
@@ -1066,23 +1018,7 @@
           "spread": 0.05,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:30:12.422536+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "asc-nfl-min-ne-2026-12-10-pos-7pt5",
-          "title": "NE -7.5",
-          "outcome": "Minnesota Vikings",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Spread",
-          "line": "Handicap 7.5 (check sign)",
-          "bid": 0.87,
-          "ask": 0.88,
-          "spread": 0.01,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-08T17:30:22.668272+00:00",
+          "quote_checked_utc": "2026-12-08T18:25:23.625942+00:00",
           "quote_warning": null
         },
         {
@@ -1098,55 +1034,7 @@
           "spread": 0.08,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:30:30.868344+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-min-ne-2026-12-10-rec-hunhen-gte2",
-          "title": "Hunter Henry 2+ Rec",
-          "outcome": "New England Patriots",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "2",
-          "bid": 0.78,
-          "ask": 0.87,
-          "spread": 0.09,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-08T17:30:31.013943+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-min-ne-2026-12-10-rec-thoc-gte3",
-          "title": "T.J. Hockenson 3+ Rec",
-          "outcome": "Minnesota Vikings",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "3",
-          "bid": 0.74,
-          "ask": 0.88,
-          "spread": 0.14,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-08T17:30:31.076494+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-min-ne-2026-12-10-ryd-tomdev-gte5",
-          "title": "Tommy DeVito 5+ Rush Yds",
-          "outcome": "New England Patriots",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "5",
-          "bid": 0.52,
-          "ask": 0.88,
-          "spread": 0.36,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-08T17:30:31.148180+00:00",
+          "quote_checked_utc": "2026-12-08T18:25:33.804715+00:00",
           "quote_warning": null
         },
         {
@@ -1157,12 +1045,44 @@
           "side_source": "marketSides.long.team",
           "type": "Total",
           "line": "Total 3.5",
-          "bid": 0.78,
-          "ask": 0.88,
-          "spread": 0.1,
+          "bid": null,
+          "ask": null,
+          "spread": null,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:30:31.173885+00:00",
+          "quote_checked_utc": "2026-12-08T18:25:33.930962+00:00",
+          "quote_warning": "Quote unavailable: <!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class"
+        },
+        {
+          "slug": "asc-nfl-min-ne-2026-12-10-pos-7pt5",
+          "title": "NE -7.5",
+          "outcome": "Minnesota Vikings",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Spread",
+          "line": "Handicap 7.5 (check sign)",
+          "bid": 0.87,
+          "ask": 0.875,
+          "spread": 0.005,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-08T18:25:43.984617+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "asc-nfl-min-ne-2026-12-10-1h-pos-6pt5",
+          "title": "NE -6.5 1H",
+          "outcome": "Minnesota Vikings",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Spread",
+          "line": "Handicap 6.5 (check sign)",
+          "bid": 0.82,
+          "ask": 0.87,
+          "spread": 0.05,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-08T18:25:44.068191+00:00",
           "quote_warning": null
         },
         {
@@ -1178,7 +1098,7 @@
           "spread": 0.11,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:30:47.446182+00:00",
+          "quote_checked_utc": "2026-12-08T18:25:44.197484+00:00",
           "quote_warning": null
         },
         {
@@ -1194,23 +1114,7 @@
           "spread": 0.04,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:30:47.602151+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "asc-nfl-min-ne-2026-12-10-1h-pos-6pt5",
-          "title": "NE -6.5 1H",
-          "outcome": "Minnesota Vikings",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Spread",
-          "line": "Handicap 6.5 (check sign)",
-          "bid": 0.83,
-          "ask": 0.86,
-          "spread": 0.03,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2026-12-08T17:30:47.762896+00:00",
+          "quote_checked_utc": "2026-12-08T18:25:44.333560+00:00",
           "quote_warning": null
         },
         {
@@ -1221,12 +1125,44 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap 6.5 (check sign)",
-          "bid": 0.8,
+          "bid": 0.82,
           "ask": 0.86,
-          "spread": 0.06,
+          "spread": 0.04,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:30:47.899720+00:00",
+          "quote_checked_utc": "2026-12-08T18:25:44.422324+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "astatc-nfl-min-ne-2026-12-10-rec-hunhen-gte2",
+          "title": "Hunter Henry 2+ Rec",
+          "outcome": "New England Patriots",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Props & other",
+          "line": "2",
+          "bid": 0.57,
+          "ask": 0.86,
+          "spread": 0.29,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-08T18:25:54.547081+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "astatc-nfl-min-ne-2026-12-10-rec-thoc-gte3",
+          "title": "T.J. Hockenson 3+ Rec",
+          "outcome": "Minnesota Vikings",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Props & other",
+          "line": "3",
+          "bid": 0.5,
+          "ask": 0.85,
+          "spread": 0.35,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-08T18:25:54.666586+00:00",
           "quote_warning": null
         },
         {
@@ -1242,7 +1178,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:30:58.141620+00:00",
+          "quote_checked_utc": "2026-12-08T18:25:54.682123+00:00",
           "quote_warning": null
         },
         {
@@ -1258,7 +1194,7 @@
           "spread": 0.06,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:30:58.216840+00:00",
+          "quote_checked_utc": "2026-12-08T18:26:04.820459+00:00",
           "quote_warning": null
         },
         {
@@ -1274,7 +1210,7 @@
           "spread": 0.04,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:30:58.346558+00:00",
+          "quote_checked_utc": "2026-12-08T18:26:04.951800+00:00",
           "quote_warning": null
         },
         {
@@ -1290,8 +1226,72 @@
           "spread": 0.22,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-08T17:30:58.405938+00:00",
+          "quote_checked_utc": "2026-12-08T18:26:05.091067+00:00",
           "quote_warning": null
+        },
+        {
+          "slug": "asc-nfl-min-ne-2026-12-10-pos-6pt5",
+          "title": "NE -6.5",
+          "outcome": "Minnesota Vikings",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Spread",
+          "line": "Handicap 6.5 (check sign)",
+          "bid": 0.84,
+          "ask": 0.855,
+          "spread": 0.015,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-08T18:26:05.182092+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "tsc-nfl-min-ne-2026-12-10-total-27pt5",
+          "title": "Over 27.5 points",
+          "outcome": "Over",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Total",
+          "line": "Total 27.5",
+          "bid": 0.82,
+          "ask": 0.855,
+          "spread": 0.035,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-08T18:26:15.343028+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "asc-nfl-min-ne-2026-12-10-1h-pos-5pt5",
+          "title": "NE -5.5 1H",
+          "outcome": "Minnesota Vikings",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Spread",
+          "line": "Handicap 5.5 (check sign)",
+          "bid": 0.8,
+          "ask": 0.85,
+          "spread": 0.05,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-08T18:26:15.468388+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "tsc-nfl-min-ne-2026-12-10-tt-ne-9pt5",
+          "title": "NE over 9.5 points",
+          "outcome": "New England Patriots",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Total",
+          "line": "Total 9.5",
+          "bid": null,
+          "ask": null,
+          "spread": null,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2026-12-08T18:26:15.593954+00:00",
+          "quote_warning": "Quote unavailable: <!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class"
         }
       ],
       "discovered_market_count": 685
