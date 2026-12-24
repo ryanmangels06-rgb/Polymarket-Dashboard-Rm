@@ -1,7 +1,7 @@
 {
   "source": "Polymarket US (polymarket.us) \u2014 official public SDK",
   "exchange": "polymarket_us",
-  "fetched_utc": "2026-12-24T14:31:15.527620+00:00",
+  "fetched_utc": "2026-12-24T20:15:50.943949+00:00",
   "quote_count": 80,
   "games_count": 1,
   "events_considered": 6,
@@ -21,12 +21,12 @@
           "side_source": "marketSides.long.team",
           "type": "Moneyline",
           "line": "Winner",
-          "bid": 0.7425,
-          "ask": 0.745,
+          "bid": 0.7225,
+          "ask": 0.725,
           "spread": 0.0025,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:27:25.095612+00:00",
+          "quote_checked_utc": "2026-12-24T20:12:12.639324+00:00",
           "quote_warning": null
         },
         {
@@ -37,12 +37,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "HOU scores first",
-          "bid": 0.43,
-          "ask": 0.7,
-          "spread": 0.27,
+          "bid": 0.63,
+          "ask": 0.64,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:27:25.111636+00:00",
+          "quote_checked_utc": "2026-12-24T20:12:12.657667+00:00",
           "quote_warning": null
         },
         {
@@ -58,7 +58,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:27:25.136498+00:00",
+          "quote_checked_utc": "2026-12-24T20:12:12.674546+00:00",
           "quote_warning": null
         },
         {
@@ -69,12 +69,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "HOU 1H / HOU Game",
-          "bid": 0.49,
-          "ask": 0.56,
-          "spread": 0.07,
+          "bid": 0.54,
+          "ask": 0.55,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:27:25.160887+00:00",
+          "quote_checked_utc": "2026-12-24T20:12:12.693715+00:00",
           "quote_warning": null
         },
         {
@@ -85,12 +85,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "HOU Texans by 15+",
-          "bid": 0.27,
-          "ask": 0.29,
-          "spread": 0.02,
+          "bid": 0.26,
+          "ask": 0.27,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:27:25.181903+00:00",
+          "quote_checked_utc": "2026-12-24T20:12:12.714934+00:00",
           "quote_warning": null
         },
         {
@@ -101,12 +101,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "14",
-          "bid": 0.62,
-          "ask": 0.63,
+          "bid": 0.59,
+          "ask": 0.6,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:27:25.201835+00:00",
+          "quote_checked_utc": "2026-12-24T20:12:12.736137+00:00",
           "quote_warning": null
         },
         {
@@ -117,12 +117,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "21",
-          "bid": 0.49,
-          "ask": 0.5,
+          "bid": 0.46,
+          "ask": 0.47,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:27:35.253768+00:00",
+          "quote_checked_utc": "2026-12-24T20:12:22.796710+00:00",
           "quote_warning": null
         },
         {
@@ -133,12 +133,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "28",
-          "bid": 0.23,
-          "ask": 0.24,
+          "bid": 0.24,
+          "ask": 0.25,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:27:35.270071+00:00",
+          "quote_checked_utc": "2026-12-24T20:12:32.856731+00:00",
           "quote_warning": null
         },
         {
@@ -149,12 +149,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "35",
-          "bid": 0.08,
-          "ask": 0.09,
+          "bid": 0.07,
+          "ask": 0.08,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:27:35.288677+00:00",
+          "quote_checked_utc": "2026-12-24T20:12:32.876004+00:00",
           "quote_warning": null
         },
         {
@@ -165,12 +165,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "7",
-          "bid": 0.49,
-          "ask": 0.72,
-          "spread": 0.23,
+          "bid": 0.7,
+          "ask": 0.71,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:27:45.336366+00:00",
+          "quote_checked_utc": "2026-12-24T20:12:32.894876+00:00",
           "quote_warning": null
         },
         {
@@ -181,12 +181,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "HOU 1H",
-          "bid": 0.64,
-          "ask": 0.65,
+          "bid": 0.61,
+          "ask": 0.62,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:27:45.361102+00:00",
+          "quote_checked_utc": "2026-12-24T20:12:32.916297+00:00",
           "quote_warning": null
         },
         {
@@ -197,13 +197,13 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "HOU 1Q",
-          "bid": 0.48,
-          "ask": 0.5,
-          "spread": 0.02,
+          "bid": null,
+          "ask": null,
+          "spread": null,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:27:45.379613+00:00",
-          "quote_warning": null
+          "quote_checked_utc": "2026-12-24T20:12:32.941746+00:00",
+          "quote_warning": "Quote unavailable: <!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class"
         },
         {
           "slug": "atc-nfl-hou-phi-2026-12-24-winner-2h-hou",
@@ -213,12 +213,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "HOU 2H",
-          "bid": 0.57,
-          "ask": 0.58,
+          "bid": 0.59,
+          "ask": 0.6,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:27:45.397998+00:00",
+          "quote_checked_utc": "2026-12-24T20:12:40.989693+00:00",
           "quote_warning": null
         },
         {
@@ -229,12 +229,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "HOU 2Q",
-          "bid": 0.57,
-          "ask": 0.58,
-          "spread": 0.01,
+          "bid": 0.52,
+          "ask": 0.56,
+          "spread": 0.04,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:27:55.441130+00:00",
+          "quote_checked_utc": "2026-12-24T20:12:43.021481+00:00",
           "quote_warning": null
         },
         {
@@ -245,12 +245,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "HOU 3Q",
-          "bid": 0.52,
-          "ask": 0.53,
-          "spread": 0.01,
+          "bid": 0.47,
+          "ask": 0.49,
+          "spread": 0.02,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:27:55.461655+00:00",
+          "quote_checked_utc": "2026-12-24T20:12:43.036237+00:00",
           "quote_warning": null
         },
         {
@@ -261,12 +261,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "HOU 4Q",
-          "bid": 0.55,
-          "ask": 0.56,
+          "bid": 0.54,
+          "ask": 0.55,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:27:55.483320+00:00",
+          "quote_checked_utc": "2026-12-24T20:12:53.091022+00:00",
           "quote_warning": null
         },
         {
@@ -277,12 +277,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "PHI scores first",
-          "bid": 0.22,
-          "ask": 0.49,
-          "spread": 0.27,
+          "bid": 0.35,
+          "ask": 0.36,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:28:05.538745+00:00",
+          "quote_checked_utc": "2026-12-24T20:12:53.107303+00:00",
           "quote_warning": null
         },
         {
@@ -294,11 +294,11 @@
           "type": "Props & other",
           "line": "PHI first TD",
           "bid": 0.35,
-          "ask": 0.39,
-          "spread": 0.04,
+          "ask": 0.36,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:28:05.554846+00:00",
+          "quote_checked_utc": "2026-12-24T20:12:53.120676+00:00",
           "quote_warning": null
         },
         {
@@ -314,7 +314,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:28:05.586483+00:00",
+          "quote_checked_utc": "2026-12-24T20:12:53.145717+00:00",
           "quote_warning": null
         },
         {
@@ -325,12 +325,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "HOU Texans by 7-14",
-          "bid": 0.22,
+          "bid": 0.25,
           "ask": 0.26,
-          "spread": 0.04,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:28:05.607479+00:00",
+          "quote_checked_utc": "2026-12-24T20:13:01.191907+00:00",
           "quote_warning": null
         },
         {
@@ -341,12 +341,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "14",
-          "bid": 0.25,
+          "bid": 0.27,
           "ask": 0.28,
-          "spread": 0.03,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:28:15.670838+00:00",
+          "quote_checked_utc": "2026-12-24T20:13:01.209708+00:00",
           "quote_warning": null
         },
         {
@@ -357,12 +357,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "21",
-          "bid": 0.15,
-          "ask": 0.16,
+          "bid": 0.16,
+          "ask": 0.17,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:28:15.685933+00:00",
+          "quote_checked_utc": "2026-12-24T20:13:11.270343+00:00",
           "quote_warning": null
         },
         {
@@ -373,12 +373,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "28",
-          "bid": 0.05,
-          "ask": 0.06,
+          "bid": 0.07,
+          "ask": 0.08,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:28:15.700105+00:00",
+          "quote_checked_utc": "2026-12-24T20:13:11.289107+00:00",
           "quote_warning": null
         },
         {
@@ -390,11 +390,11 @@
           "type": "Props & other",
           "line": "35",
           "bid": 0.01,
-          "ask": 0.03,
-          "spread": 0.02,
+          "ask": 0.02,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:28:25.757950+00:00",
+          "quote_checked_utc": "2026-12-24T20:13:11.307457+00:00",
           "quote_warning": null
         },
         {
@@ -405,12 +405,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "7",
-          "bid": 0.25,
-          "ask": 0.51,
-          "spread": 0.26,
+          "bid": 0.28,
+          "ask": 0.29,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:28:25.775897+00:00",
+          "quote_checked_utc": "2026-12-24T20:13:11.328524+00:00",
           "quote_warning": null
         },
         {
@@ -426,7 +426,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:28:25.792866+00:00",
+          "quote_checked_utc": "2026-12-24T20:13:19.379854+00:00",
           "quote_warning": null
         },
         {
@@ -437,12 +437,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "Tie 1Q",
-          "bid": 0.23,
+          "bid": 0.25,
           "ask": 0.26,
-          "spread": 0.03,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:28:25.812945+00:00",
+          "quote_checked_utc": "2026-12-24T20:13:29.432469+00:00",
           "quote_warning": null
         },
         {
@@ -453,12 +453,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "Tie 2H",
-          "bid": 0.07,
-          "ask": 0.1,
-          "spread": 0.03,
+          "bid": 0.06,
+          "ask": 0.07,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:28:35.855425+00:00",
+          "quote_checked_utc": "2026-12-24T20:13:29.447374+00:00",
           "quote_warning": null
         },
         {
@@ -474,7 +474,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:28:35.877153+00:00",
+          "quote_checked_utc": "2026-12-24T20:13:29.470562+00:00",
           "quote_warning": null
         },
         {
@@ -485,13 +485,13 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "Tie 3Q",
-          "bid": null,
-          "ask": null,
-          "spread": null,
+          "bid": 0.23,
+          "ask": 0.24,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:28:35.895563+00:00",
-          "quote_warning": "Quote unavailable: <!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class"
+          "quote_checked_utc": "2026-12-24T20:13:29.485828+00:00",
+          "quote_warning": null
         },
         {
           "slug": "atc-nfl-hou-phi-2026-12-24-winner-4q-draw",
@@ -501,12 +501,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "Tie 4Q",
-          "bid": 0.14,
-          "ask": 0.15,
+          "bid": 0.16,
+          "ask": 0.17,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:28:45.936665+00:00",
+          "quote_checked_utc": "2026-12-24T20:13:29.501225+00:00",
           "quote_warning": null
         },
         {
@@ -517,12 +517,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "Neither team",
-          "bid": 0.01,
-          "ask": 0.04,
-          "spread": 0.03,
+          "bid": null,
+          "ask": 0.01,
+          "spread": null,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:28:45.952972+00:00",
+          "quote_checked_utc": "2026-12-24T20:13:39.559957+00:00",
           "quote_warning": null
         },
         {
@@ -533,12 +533,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "Neither team TD",
-          "bid": 0.02,
-          "ask": 0.03,
+          "bid": 0.01,
+          "ask": 0.02,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:28:45.972462+00:00",
+          "quote_checked_utc": "2026-12-24T20:13:39.575295+00:00",
           "quote_warning": null
         },
         {
@@ -549,12 +549,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "HOU 1H / PHI Game",
-          "bid": 0.06,
-          "ask": 0.08,
-          "spread": 0.02,
+          "bid": 0.08,
+          "ask": 0.09,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:28:45.993416+00:00",
+          "quote_checked_utc": "2026-12-24T20:13:39.589178+00:00",
           "quote_warning": null
         },
         {
@@ -565,12 +565,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "HOU Texans by 1-6",
-          "bid": 0.19,
+          "bid": 0.21,
           "ask": 0.22,
-          "spread": 0.03,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:28:46.011698+00:00",
+          "quote_checked_utc": "2026-12-24T20:13:39.606741+00:00",
           "quote_warning": null
         },
         {
@@ -582,11 +582,11 @@
           "type": "Props & other",
           "line": "14",
           "bid": 0.1,
-          "ask": 0.13,
-          "spread": 0.03,
+          "ask": 0.11,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:28:56.058869+00:00",
+          "quote_checked_utc": "2026-12-24T20:13:39.619893+00:00",
           "quote_warning": null
         },
         {
@@ -597,12 +597,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "21",
-          "bid": 0.36,
-          "ask": 0.37,
+          "bid": 0.37,
+          "ask": 0.38,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:28:56.086556+00:00",
+          "quote_checked_utc": "2026-12-24T20:13:49.678541+00:00",
           "quote_warning": null
         },
         {
@@ -618,7 +618,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:28:56.108596+00:00",
+          "quote_checked_utc": "2026-12-24T20:13:49.692607+00:00",
           "quote_warning": null
         },
         {
@@ -629,12 +629,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "35",
-          "bid": 0.89,
-          "ask": 0.9,
+          "bid": 0.9,
+          "ask": 0.91,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:28:56.131114+00:00",
+          "quote_checked_utc": "2026-12-24T20:13:49.710511+00:00",
           "quote_warning": null
         },
         {
@@ -650,7 +650,7 @@
           "spread": null,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:29:04.173559+00:00",
+          "quote_checked_utc": "2026-12-24T20:13:49.726317+00:00",
           "quote_warning": null
         },
         {
@@ -666,7 +666,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:29:04.195480+00:00",
+          "quote_checked_utc": "2026-12-24T20:13:49.740832+00:00",
           "quote_warning": null
         },
         {
@@ -677,12 +677,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "PHI 1Q",
-          "bid": 0.25,
+          "bid": 0.26,
           "ask": 0.27,
-          "spread": 0.02,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:29:04.210146+00:00",
+          "quote_checked_utc": "2026-12-24T20:13:57.791428+00:00",
           "quote_warning": null
         },
         {
@@ -693,12 +693,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "PHI 2H",
-          "bid": 0.32,
-          "ask": 0.33,
+          "bid": 0.31,
+          "ask": 0.32,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:29:12.251880+00:00",
+          "quote_checked_utc": "2026-12-24T20:13:57.809586+00:00",
           "quote_warning": null
         },
         {
@@ -714,7 +714,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:29:12.287603+00:00",
+          "quote_checked_utc": "2026-12-24T20:13:57.829968+00:00",
           "quote_warning": null
         },
         {
@@ -725,12 +725,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "PHI 3Q",
-          "bid": 0.28,
-          "ask": 0.29,
+          "bid": 0.29,
+          "ask": 0.3,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:29:12.330968+00:00",
+          "quote_checked_utc": "2026-12-24T20:13:57.868296+00:00",
           "quote_warning": null
         },
         {
@@ -741,12 +741,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "PHI 4Q",
-          "bid": 0.29,
-          "ask": 0.3,
+          "bid": 0.31,
+          "ask": 0.32,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:29:20.371670+00:00",
+          "quote_checked_utc": "2026-12-24T20:14:05.915517+00:00",
           "quote_warning": null
         },
         {
@@ -757,12 +757,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "1H Tie / HOU Game",
-          "bid": 0.02,
-          "ask": 0.06,
-          "spread": 0.04,
+          "bid": 0.06,
+          "ask": 0.07,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:29:20.391806+00:00",
+          "quote_checked_utc": "2026-12-24T20:14:05.932216+00:00",
           "quote_warning": null
         },
         {
@@ -778,7 +778,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:29:30.439812+00:00",
+          "quote_checked_utc": "2026-12-24T20:14:05.952842+00:00",
           "quote_warning": null
         },
         {
@@ -794,7 +794,7 @@
           "spread": null,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:29:30.465176+00:00",
+          "quote_checked_utc": "2026-12-24T20:14:13.997635+00:00",
           "quote_warning": null
         },
         {
@@ -805,12 +805,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "PHI Eagles by 1-6",
-          "bid": 0.11,
-          "ask": 0.14,
-          "spread": 0.03,
+          "bid": 0.15,
+          "ask": 0.16,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:29:30.479221+00:00",
+          "quote_checked_utc": "2026-12-24T20:14:14.013870+00:00",
           "quote_warning": null
         },
         {
@@ -822,11 +822,11 @@
           "type": "Props & other",
           "line": "1H Tie / PHI Game",
           "bid": 0.02,
-          "ask": 0.05,
-          "spread": 0.03,
+          "ask": 0.03,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:29:40.526129+00:00",
+          "quote_checked_utc": "2026-12-24T20:14:14.031311+00:00",
           "quote_warning": null
         },
         {
@@ -842,7 +842,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:29:40.540376+00:00",
+          "quote_checked_utc": "2026-12-24T20:14:14.046831+00:00",
           "quote_warning": null
         },
         {
@@ -853,12 +853,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "PHI 1H / HOU Game",
-          "bid": 0.1,
-          "ask": 0.12,
-          "spread": 0.02,
+          "bid": 0.12,
+          "ask": 0.13,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:29:50.594183+00:00",
+          "quote_checked_utc": "2026-12-24T20:14:22.096641+00:00",
           "quote_warning": null
         },
         {
@@ -869,12 +869,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "PHI Eagles by 15+",
-          "bid": 0.02,
-          "ask": 0.04,
-          "spread": 0.02,
+          "bid": 0.04,
+          "ask": 0.05,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:29:50.606916+00:00",
+          "quote_checked_utc": "2026-12-24T20:14:22.115392+00:00",
           "quote_warning": null
         },
         {
@@ -890,7 +890,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:29:50.620007+00:00",
+          "quote_checked_utc": "2026-12-24T20:14:30.159616+00:00",
           "quote_warning": null
         },
         {
@@ -901,12 +901,12 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "PHI 1H / PHI Game",
-          "bid": 0.1,
-          "ask": 0.15,
-          "spread": 0.05,
+          "bid": 0.16,
+          "ask": 0.17,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:30:00.676105+00:00",
+          "quote_checked_utc": "2026-12-24T20:14:30.179415+00:00",
           "quote_warning": null
         },
         {
@@ -917,12 +917,12 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap -10.5 (check sign)",
-          "bid": 0.21,
-          "ask": 0.22,
+          "bid": 0.2,
+          "ask": 0.21,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:30:00.708842+00:00",
+          "quote_checked_utc": "2026-12-24T20:14:30.193251+00:00",
           "quote_warning": null
         },
         {
@@ -933,12 +933,12 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap -13.5 (check sign)",
-          "bid": 0.15,
-          "ask": 0.16,
+          "bid": 0.14,
+          "ask": 0.15,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:30:10.760237+00:00",
+          "quote_checked_utc": "2026-12-24T20:14:38.237102+00:00",
           "quote_warning": null
         },
         {
@@ -949,12 +949,12 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap -14.5 (check sign)",
-          "bid": 0.11,
-          "ask": 0.13,
-          "spread": 0.02,
+          "bid": 0.1,
+          "ask": 0.11,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:30:10.781345+00:00",
+          "quote_checked_utc": "2026-12-24T20:14:38.257385+00:00",
           "quote_warning": null
         },
         {
@@ -965,12 +965,12 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap -16.5 (check sign)",
-          "bid": 0.1,
-          "ask": 0.15,
-          "spread": 0.05,
+          "bid": 0.09,
+          "ask": 0.1,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:30:10.795939+00:00",
+          "quote_checked_utc": "2026-12-24T20:14:46.307132+00:00",
           "quote_warning": null
         },
         {
@@ -981,12 +981,12 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap -17.5 (check sign)",
-          "bid": 0.05,
-          "ask": 0.13,
-          "spread": 0.08,
+          "bid": 0.08,
+          "ask": 0.12,
+          "spread": 0.04,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:30:20.852252+00:00",
+          "quote_checked_utc": "2026-12-24T20:14:46.322419+00:00",
           "quote_warning": null
         },
         {
@@ -997,12 +997,12 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap -19.5 (check sign)",
-          "bid": 0.12,
-          "ask": 0.13,
+          "bid": 0.04,
+          "ask": 0.05,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:30:20.880652+00:00",
+          "quote_checked_utc": "2026-12-24T20:14:46.340441+00:00",
           "quote_warning": null
         },
         {
@@ -1018,7 +1018,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:30:30.944664+00:00",
+          "quote_checked_utc": "2026-12-24T20:14:54.381090+00:00",
           "quote_warning": null
         },
         {
@@ -1029,12 +1029,12 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap -20.5 (check sign)",
-          "bid": 0.1,
-          "ask": 0.11,
+          "bid": 0.04,
+          "ask": 0.05,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:30:30.967593+00:00",
+          "quote_checked_utc": "2026-12-24T20:14:54.395885+00:00",
           "quote_warning": null
         },
         {
@@ -1045,12 +1045,12 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap -21.5 (check sign)",
-          "bid": 0.01,
-          "ask": 0.09,
-          "spread": 0.08,
+          "bid": 0.02,
+          "ask": 0.03,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:30:30.986674+00:00",
+          "quote_checked_utc": "2026-12-24T20:14:54.417448+00:00",
           "quote_warning": null
         },
         {
@@ -1062,11 +1062,11 @@
           "type": "Spread",
           "line": "Handicap -23.5 (check sign)",
           "bid": 0.01,
-          "ask": 0.09,
-          "spread": 0.08,
+          "ask": 0.02,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:30:31.015031+00:00",
+          "quote_checked_utc": "2026-12-24T20:14:54.434177+00:00",
           "quote_warning": null
         },
         {
@@ -1082,7 +1082,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:30:41.082002+00:00",
+          "quote_checked_utc": "2026-12-24T20:15:02.480211+00:00",
           "quote_warning": null
         },
         {
@@ -1093,12 +1093,12 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap -3.5 (check sign)",
-          "bid": 0.51,
-          "ask": 0.52,
+          "bid": 0.5,
+          "ask": 0.51,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:30:41.101124+00:00",
+          "quote_checked_utc": "2026-12-24T20:15:02.496812+00:00",
           "quote_warning": null
         },
         {
@@ -1114,7 +1114,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:30:49.142831+00:00",
+          "quote_checked_utc": "2026-12-24T20:15:10.542802+00:00",
           "quote_warning": null
         },
         {
@@ -1125,12 +1125,12 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap -5.5 (check sign)",
-          "bid": 0.44,
-          "ask": 0.45,
+          "bid": 0.43,
+          "ask": 0.44,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:30:49.161452+00:00",
+          "quote_checked_utc": "2026-12-24T20:15:10.557645+00:00",
           "quote_warning": null
         },
         {
@@ -1141,12 +1141,12 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap -6.5 (check sign)",
-          "bid": 0.39,
-          "ask": 0.4,
+          "bid": 0.38,
+          "ask": 0.39,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:30:49.179377+00:00",
+          "quote_checked_utc": "2026-12-24T20:15:10.585605+00:00",
           "quote_warning": null
         },
         {
@@ -1157,12 +1157,12 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap -7.5 (check sign)",
-          "bid": 0.31,
-          "ask": 0.33,
-          "spread": 0.02,
+          "bid": 0.3,
+          "ask": 0.31,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:30:57.214860+00:00",
+          "quote_checked_utc": "2026-12-24T20:15:20.645096+00:00",
           "quote_warning": null
         },
         {
@@ -1173,12 +1173,12 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap -8.5 (check sign)",
-          "bid": 0.29,
-          "ask": 0.33,
-          "spread": 0.04,
+          "bid": 0.3,
+          "ask": 0.31,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:30:57.238247+00:00",
+          "quote_checked_utc": "2026-12-24T20:15:20.661818+00:00",
           "quote_warning": null
         },
         {
@@ -1194,7 +1194,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:30:57.268817+00:00",
+          "quote_checked_utc": "2026-12-24T20:15:30.719856+00:00",
           "quote_warning": null
         },
         {
@@ -1206,11 +1206,11 @@
           "type": "Spread",
           "line": "Handicap 10.5 (check sign)",
           "bid": 0.93,
-          "ask": 0.95,
-          "spread": 0.02,
+          "ask": 0.94,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:30:57.289618+00:00",
+          "quote_checked_utc": "2026-12-24T20:15:30.734602+00:00",
           "quote_warning": null
         },
         {
@@ -1221,13 +1221,13 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap 13.5 (check sign)",
-          "bid": 0.95,
-          "ask": 0.99,
-          "spread": 0.04,
+          "bid": null,
+          "ask": null,
+          "spread": null,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:31:05.329977+00:00",
-          "quote_warning": null
+          "quote_checked_utc": "2026-12-24T20:15:30.750219+00:00",
+          "quote_warning": "Quote unavailable: <!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class"
         },
         {
           "slug": "asc-nfl-hou-phi-2026-12-24-1h-pos-14pt5",
@@ -1237,12 +1237,12 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap 14.5 (check sign)",
-          "bid": 0.96,
+          "bid": 0.98,
           "ask": 0.99,
-          "spread": 0.03,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:31:05.348082+00:00",
+          "quote_checked_utc": "2026-12-24T20:15:38.812929+00:00",
           "quote_warning": null
         },
         {
@@ -1253,12 +1253,12 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap 16.5 (check sign)",
-          "bid": 0.94,
+          "bid": 0.98,
           "ask": 0.99,
-          "spread": 0.05,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:31:05.366229+00:00",
+          "quote_checked_utc": "2026-12-24T20:15:40.845365+00:00",
           "quote_warning": null
         },
         {
@@ -1269,12 +1269,12 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap 1.5 (check sign)",
-          "bid": 0.74,
-          "ask": 0.75,
+          "bid": 0.72,
+          "ask": 0.73,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:31:15.486861+00:00",
+          "quote_checked_utc": "2026-12-24T20:15:40.863825+00:00",
           "quote_warning": null
         },
         {
@@ -1285,16 +1285,16 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap 2.5 (check sign)",
-          "bid": 0.76,
-          "ask": 0.77,
+          "bid": 0.75,
+          "ask": 0.76,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2026-12-24T14:31:15.505504+00:00",
+          "quote_checked_utc": "2026-12-24T20:15:50.923443+00:00",
           "quote_warning": null
         }
       ],
-      "discovered_market_count": 605
+      "discovered_market_count": 691
     }
   ],
   "execution_warning": "Read-only data; refresh the exact market before trading. No order execution."
