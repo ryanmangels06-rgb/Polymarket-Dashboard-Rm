@@ -1,7 +1,7 @@
 {
   "source": "Polymarket US (polymarket.us) \u2014 official public SDK",
   "exchange": "polymarket_us",
-  "fetched_utc": "2027-01-02T07:05:37.600728+00:00",
+  "fetched_utc": "2027-01-02T14:27:10.917524+00:00",
   "quote_count": 80,
   "games_count": 1,
   "events_considered": 6,
@@ -26,7 +26,7 @@
           "spread": 0.001,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:01:49.283370+00:00",
+          "quote_checked_utc": "2027-01-02T14:23:09.176719+00:00",
           "quote_warning": null
         },
         {
@@ -42,7 +42,7 @@
           "spread": 0.055,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:01:49.303971+00:00",
+          "quote_checked_utc": "2027-01-02T14:23:09.196623+00:00",
           "quote_warning": null
         },
         {
@@ -53,12 +53,12 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap 21.5 (check sign)",
-          "bid": 0.9,
+          "bid": 0.89,
           "ask": 0.99,
-          "spread": 0.09,
+          "spread": 0.1,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:01:49.458369+00:00",
+          "quote_checked_utc": "2027-01-02T14:23:09.325274+00:00",
           "quote_warning": null
         },
         {
@@ -74,23 +74,7 @@
           "spread": 0.09,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:01:49.633145+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "asc-nfl-was-jax-2027-01-02-2h-pos-17pt5",
-          "title": "JAX -17.5 2H",
-          "outcome": "Washington Commanders",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Spread",
-          "line": "Handicap 17.5 (check sign)",
-          "bid": 0.88,
-          "ask": 0.99,
-          "spread": 0.11,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2027-01-02T07:01:49.773746+00:00",
+          "quote_checked_utc": "2027-01-02T14:23:09.456709+00:00",
           "quote_warning": null
         },
         {
@@ -106,7 +90,7 @@
           "spread": 0.1,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:01:49.931167+00:00",
+          "quote_checked_utc": "2027-01-02T14:23:09.542702+00:00",
           "quote_warning": null
         },
         {
@@ -122,7 +106,7 @@
           "spread": 0.08,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:02:00.044979+00:00",
+          "quote_checked_utc": "2027-01-02T14:23:09.635018+00:00",
           "quote_warning": null
         },
         {
@@ -138,7 +122,7 @@
           "spread": 0.07,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:02:00.101096+00:00",
+          "quote_checked_utc": "2027-01-02T14:23:19.786026+00:00",
           "quote_warning": null
         },
         {
@@ -154,7 +138,7 @@
           "spread": 0.07,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:02:00.153318+00:00",
+          "quote_checked_utc": "2027-01-02T14:23:19.875590+00:00",
           "quote_warning": null
         },
         {
@@ -170,7 +154,7 @@
           "spread": 0.03,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:02:00.310760+00:00",
+          "quote_checked_utc": "2027-01-02T14:23:20.008969+00:00",
           "quote_warning": null
         },
         {
@@ -186,7 +170,7 @@
           "spread": 0.05,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:02:00.473596+00:00",
+          "quote_checked_utc": "2027-01-02T14:23:20.135887+00:00",
           "quote_warning": null
         },
         {
@@ -202,7 +186,7 @@
           "spread": 0.05,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:02:10.606312+00:00",
+          "quote_checked_utc": "2027-01-02T14:23:20.257975+00:00",
           "quote_warning": null
         },
         {
@@ -218,39 +202,7 @@
           "spread": 0.025,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:02:20.725795+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "tsc-nfl-was-jax-2027-01-02-2q-1pt5",
-          "title": "Over 1.5 2Q",
-          "outcome": "Over",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Total",
-          "line": "Total 1.5",
-          "bid": 0.84,
-          "ask": 0.99,
-          "spread": 0.15,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2027-01-02T07:02:20.780296+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "tsc-nfl-was-jax-2027-01-02-4q-0pt5",
-          "title": "Over 0.5 4Q",
-          "outcome": "Over",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Total",
-          "line": "Total 0.5",
-          "bid": 0.81,
-          "ask": 0.99,
-          "spread": 0.18,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2027-01-02T07:02:20.936969+00:00",
+          "quote_checked_utc": "2027-01-02T14:23:30.404988+00:00",
           "quote_warning": null
         },
         {
@@ -261,12 +213,12 @@
           "side_source": "marketSides.long.team",
           "type": "Total",
           "line": "Total 18.5",
-          "bid": 0.95,
+          "bid": 0.945,
           "ask": 0.99,
-          "spread": 0.04,
+          "spread": 0.045,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:02:21.103302+00:00",
+          "quote_checked_utc": "2027-01-02T14:23:30.498932+00:00",
           "quote_warning": null
         },
         {
@@ -282,7 +234,7 @@
           "spread": 0.05,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:02:21.180239+00:00",
+          "quote_checked_utc": "2027-01-02T14:23:30.632732+00:00",
           "quote_warning": null
         },
         {
@@ -298,7 +250,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:02:31.319824+00:00",
+          "quote_checked_utc": "2027-01-02T14:23:38.789038+00:00",
           "quote_warning": null
         },
         {
@@ -309,12 +261,60 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap 20.5 (check sign)",
-          "bid": 0.88,
+          "bid": 0.97,
           "ask": 0.98,
-          "spread": 0.1,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:02:41.506024+00:00",
+          "quote_checked_utc": "2027-01-02T14:23:38.806908+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "asc-nfl-was-jax-2027-01-02-2h-pos-17pt5",
+          "title": "JAX -17.5 2H",
+          "outcome": "Washington Commanders",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Spread",
+          "line": "Handicap 17.5 (check sign)",
+          "bid": 0.97,
+          "ask": 0.98,
+          "spread": 0.01,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2027-01-02T14:23:46.873631+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "tsc-nfl-was-jax-2027-01-02-2q-1pt5",
+          "title": "Over 1.5 2Q",
+          "outcome": "Over",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Total",
+          "line": "Total 1.5",
+          "bid": 0.97,
+          "ask": 0.98,
+          "spread": 0.01,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2027-01-02T14:23:46.890414+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "tsc-nfl-was-jax-2027-01-02-4q-0pt5",
+          "title": "Over 0.5 4Q",
+          "outcome": "Over",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Total",
+          "line": "Total 0.5",
+          "bid": 0.97,
+          "ask": 0.98,
+          "spread": 0.01,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2027-01-02T14:23:47.020664+00:00",
           "quote_warning": null
         },
         {
@@ -330,23 +330,7 @@
           "spread": 0.005,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:02:41.672612+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "asc-nfl-was-jax-2027-01-02-2h-pos-16pt5",
-          "title": "JAX -16.5 2H",
-          "outcome": "Washington Commanders",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Spread",
-          "line": "Handicap 16.5 (check sign)",
-          "bid": 0.96,
-          "ask": 0.97,
-          "spread": 0.01,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2027-01-02T07:02:41.737022+00:00",
+          "quote_checked_utc": "2027-01-02T14:23:47.135779+00:00",
           "quote_warning": null
         },
         {
@@ -362,7 +346,7 @@
           "spread": 0.005,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:02:41.916767+00:00",
+          "quote_checked_utc": "2027-01-02T14:23:55.275678+00:00",
           "quote_warning": null
         },
         {
@@ -378,7 +362,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:02:42.050658+00:00",
+          "quote_checked_utc": "2027-01-02T14:23:55.370548+00:00",
           "quote_warning": null
         },
         {
@@ -394,7 +378,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:02:52.174647+00:00",
+          "quote_checked_utc": "2027-01-02T14:23:55.462389+00:00",
           "quote_warning": null
         },
         {
@@ -410,7 +394,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:03:00.384091+00:00",
+          "quote_checked_utc": "2027-01-02T14:24:03.618949+00:00",
           "quote_warning": null
         },
         {
@@ -426,7 +410,23 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:03:00.532216+00:00",
+          "quote_checked_utc": "2027-01-02T14:24:03.723514+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "asc-nfl-was-jax-2027-01-02-2h-pos-16pt5",
+          "title": "JAX -16.5 2H",
+          "outcome": "Washington Commanders",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Spread",
+          "line": "Handicap 16.5 (check sign)",
+          "bid": 0.95,
+          "ask": 0.96,
+          "spread": 0.01,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2027-01-02T14:24:03.838039+00:00",
           "quote_warning": null
         },
         {
@@ -442,7 +442,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:03:00.658557+00:00",
+          "quote_checked_utc": "2027-01-02T14:24:11.998752+00:00",
           "quote_warning": null
         },
         {
@@ -458,7 +458,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:03:00.714034+00:00",
+          "quote_checked_utc": "2027-01-02T14:24:12.091559+00:00",
           "quote_warning": null
         },
         {
@@ -474,7 +474,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:03:10.905902+00:00",
+          "quote_checked_utc": "2027-01-02T14:24:12.187265+00:00",
           "quote_warning": null
         },
         {
@@ -490,7 +490,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:03:21.025067+00:00",
+          "quote_checked_utc": "2027-01-02T14:24:20.317240+00:00",
           "quote_warning": null
         },
         {
@@ -506,7 +506,7 @@
           "spread": 0.005,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:03:21.179496+00:00",
+          "quote_checked_utc": "2027-01-02T14:24:20.443287+00:00",
           "quote_warning": null
         },
         {
@@ -522,7 +522,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:03:21.318750+00:00",
+          "quote_checked_utc": "2027-01-02T14:24:30.590323+00:00",
           "quote_warning": null
         },
         {
@@ -538,23 +538,23 @@
           "spread": 0.005,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:03:21.497558+00:00",
+          "quote_checked_utc": "2027-01-02T14:24:30.705495+00:00",
           "quote_warning": null
         },
         {
-          "slug": "tsc-nfl-was-jax-2027-01-02-1q-1pt5",
-          "title": "Over 1.5 1Q",
+          "slug": "tsc-nfl-was-jax-2027-01-02-2q-4pt5",
+          "title": "Over 4.5 2Q",
           "outcome": "Over",
           "side_verified": true,
           "side_source": "marketSides.long.team",
           "type": "Total",
-          "line": "Total 1.5",
+          "line": "Total 4.5",
           "bid": 0.94,
           "ask": 0.95,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:03:21.654704+00:00",
+          "quote_checked_utc": "2027-01-02T14:24:30.806292+00:00",
           "quote_warning": null
         },
         {
@@ -570,23 +570,23 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:03:31.884022+00:00",
+          "quote_checked_utc": "2027-01-02T14:24:40.981305+00:00",
           "quote_warning": null
         },
         {
-          "slug": "tsc-nfl-was-jax-2027-01-02-2q-4pt5",
-          "title": "Over 4.5 2Q",
-          "outcome": "Over",
+          "slug": "asc-nfl-was-jax-2027-01-02-2h-pos-14pt5",
+          "title": "JAX -14.5 2H",
+          "outcome": "Washington Commanders",
           "side_verified": true,
           "side_source": "marketSides.long.team",
-          "type": "Total",
-          "line": "Total 4.5",
+          "type": "Spread",
+          "line": "Handicap 14.5 (check sign)",
           "bid": 0.93,
-          "ask": 0.95,
-          "spread": 0.02,
+          "ask": 0.94,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:03:40.059750+00:00",
+          "quote_checked_utc": "2027-01-02T14:24:41.082272+00:00",
           "quote_warning": null
         },
         {
@@ -602,23 +602,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:03:40.199388+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "asc-nfl-was-jax-2027-01-02-2h-pos-14pt5",
-          "title": "JAX -14.5 2H",
-          "outcome": "Washington Commanders",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Spread",
-          "line": "Handicap 14.5 (check sign)",
-          "bid": 0.92,
-          "ask": 0.94,
-          "spread": 0.02,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2027-01-02T07:03:40.352726+00:00",
+          "quote_checked_utc": "2027-01-02T14:24:41.175645+00:00",
           "quote_warning": null
         },
         {
@@ -634,7 +618,39 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:03:40.409213+00:00",
+          "quote_checked_utc": "2027-01-02T14:24:51.357055+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "astatc-nfl-was-jax-2027-01-02-toyd-jax-250pt5",
+          "title": "JAX over 250.5 offensive yards",
+          "outcome": "Jacksonville Jaguars",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Props & other",
+          "line": "250.5",
+          "bid": 0.92,
+          "ask": 0.93,
+          "spread": 0.01,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2027-01-02T14:24:51.493525+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "tsc-nfl-was-jax-2027-01-02-1q-1pt5",
+          "title": "Over 1.5 1Q",
+          "outcome": "Over",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Total",
+          "line": "Total 1.5",
+          "bid": 0.92,
+          "ask": 0.93,
+          "spread": 0.01,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2027-01-02T14:24:51.581943+00:00",
           "quote_warning": null
         },
         {
@@ -650,39 +666,7 @@
           "spread": 0.005,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:03:48.601253+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-was-jax-2027-01-02-toyd-jax-250pt5",
-          "title": "JAX over 250.5 offensive yards",
-          "outcome": "Jacksonville Jaguars",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "250.5",
-          "bid": 0.91,
-          "ask": 0.92,
-          "spread": 0.01,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2027-01-02T07:03:48.755370+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-was-jax-2027-01-02-ryd-bhatut-gte20",
-          "title": "Bhayshul Tuten 20+ Rush Yds",
-          "outcome": "Jacksonville Jaguars",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "20",
-          "bid": 0.9,
-          "ask": 0.91,
-          "spread": 0.01,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2027-01-02T07:03:56.944885+00:00",
+          "quote_checked_utc": "2027-01-02T14:25:01.775945+00:00",
           "quote_warning": null
         },
         {
@@ -698,7 +682,23 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:03:57.096860+00:00",
+          "quote_checked_utc": "2027-01-02T14:25:01.913573+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "tsc-nfl-was-jax-2027-01-02-tt-jax-14pt5",
+          "title": "JAX over 14.5 points",
+          "outcome": "Jacksonville Jaguars",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Total",
+          "line": "Total 14.5",
+          "bid": 0.89,
+          "ask": 0.91,
+          "spread": 0.02,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2027-01-02T14:25:02.017729+00:00",
           "quote_warning": null
         },
         {
@@ -714,7 +714,7 @@
           "spread": 0.005,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:03:57.222992+00:00",
+          "quote_checked_utc": "2027-01-02T14:25:12.173649+00:00",
           "quote_warning": null
         },
         {
@@ -730,7 +730,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:03:57.277029+00:00",
+          "quote_checked_utc": "2027-01-02T14:25:12.271733+00:00",
           "quote_warning": null
         },
         {
@@ -746,39 +746,7 @@
           "spread": 0.005,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:04:05.494743+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-was-jax-2027-01-02-pyd-trelaw-gte150",
-          "title": "Trevor Lawrence 150+ Pass Yds",
-          "outcome": "Jacksonville Jaguars",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "150",
-          "bid": 0.89,
-          "ask": 0.9,
-          "spread": 0.01,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2027-01-02T07:04:05.637717+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "tsc-nfl-was-jax-2027-01-02-tt-jax-14pt5",
-          "title": "JAX over 14.5 points",
-          "outcome": "Jacksonville Jaguars",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Total",
-          "line": "Total 14.5",
-          "bid": 0.89,
-          "ask": 0.9,
-          "spread": 0.01,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2027-01-02T07:04:05.790828+00:00",
+          "quote_checked_utc": "2027-01-02T14:25:12.414642+00:00",
           "quote_warning": null
         },
         {
@@ -794,7 +762,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:04:15.915358+00:00",
+          "quote_checked_utc": "2027-01-02T14:25:22.579803+00:00",
           "quote_warning": null
         },
         {
@@ -810,23 +778,39 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:04:15.976099+00:00",
+          "quote_checked_utc": "2027-01-02T14:25:22.673737+00:00",
           "quote_warning": null
         },
         {
-          "slug": "astatc-nfl-was-jax-2027-01-02-recyd-antwil-gte20",
-          "title": "Antonio Williams 20+ Rec Yds",
-          "outcome": "Washington Commanders",
+          "slug": "astatc-nfl-was-jax-2027-01-02-pyd-trelaw-gte150",
+          "title": "Trevor Lawrence 150+ Pass Yds",
+          "outcome": "Jacksonville Jaguars",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Props & other",
+          "line": "150",
+          "bid": 0.79,
+          "ask": 0.89,
+          "spread": 0.1,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2027-01-02T14:25:22.802135+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "astatc-nfl-was-jax-2027-01-02-ryd-bhatut-gte20",
+          "title": "Bhayshul Tuten 20+ Rush Yds",
+          "outcome": "Jacksonville Jaguars",
           "side_verified": true,
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "20",
-          "bid": 0.88,
+          "bid": 0.79,
           "ask": 0.89,
-          "spread": 0.01,
+          "spread": 0.1,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:04:16.130754+00:00",
+          "quote_checked_utc": "2027-01-02T14:25:32.995349+00:00",
           "quote_warning": null
         },
         {
@@ -842,39 +826,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:04:16.305718+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-was-jax-2027-01-02-pyd-jaydan-gte125",
-          "title": "Jayden Daniels 125+ Pass Yds",
-          "outcome": "Washington Commanders",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "125",
-          "bid": 0.87,
-          "ask": 0.88,
-          "spread": 0.01,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2027-01-02T07:04:26.538751+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-was-jax-2027-01-02-rec-parwas-gte3",
-          "title": "Parker Washington 3+ Rec",
-          "outcome": "Jacksonville Jaguars",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "3",
-          "bid": 0.87,
-          "ask": 0.88,
-          "spread": 0.01,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2027-01-02T07:04:26.659712+00:00",
+          "quote_checked_utc": "2027-01-02T14:25:33.146136+00:00",
           "quote_warning": null
         },
         {
@@ -885,12 +837,12 @@
           "side_source": "marketSides.long.team",
           "type": "Total",
           "line": "Total 30.5",
-          "bid": 0.87,
-          "ask": 0.875,
-          "spread": 0.005,
+          "bid": 0.865,
+          "ask": 0.88,
+          "spread": 0.015,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:04:26.810953+00:00",
+          "quote_checked_utc": "2027-01-02T14:25:33.280788+00:00",
           "quote_warning": null
         },
         {
@@ -906,7 +858,23 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:04:26.970909+00:00",
+          "quote_checked_utc": "2027-01-02T14:25:43.461811+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "astatc-nfl-was-jax-2027-01-02-pyd-jaydan-gte125",
+          "title": "Jayden Daniels 125+ Pass Yds",
+          "outcome": "Washington Commanders",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Props & other",
+          "line": "125",
+          "bid": 0.85,
+          "ask": 0.86,
+          "spread": 0.01,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2027-01-02T14:25:43.605291+00:00",
           "quote_warning": null
         },
         {
@@ -922,7 +890,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:04:36.211150+00:00",
+          "quote_checked_utc": "2027-01-02T14:25:43.707571+00:00",
           "quote_warning": null
         },
         {
@@ -938,7 +906,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:04:36.267630+00:00",
+          "quote_checked_utc": "2027-01-02T14:25:53.843861+00:00",
           "quote_warning": null
         },
         {
@@ -954,7 +922,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:04:36.411470+00:00",
+          "quote_checked_utc": "2027-01-02T14:25:53.977151+00:00",
           "quote_warning": null
         },
         {
@@ -965,28 +933,28 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap 20.5 (check sign)",
-          "bid": 0.855,
-          "ask": 0.86,
+          "bid": 0.86,
+          "ask": 0.865,
           "spread": 0.005,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:04:36.596795+00:00",
+          "quote_checked_utc": "2027-01-02T14:25:54.104039+00:00",
           "quote_warning": null
         },
         {
-          "slug": "astatc-nfl-was-jax-2027-01-02-rec-chioko-gte2",
-          "title": "Chig Okonkwo 2+ Rec",
+          "slug": "astatc-nfl-was-jax-2027-01-02-recyd-antwil-gte20",
+          "title": "Antonio Williams 20+ Rec Yds",
           "outcome": "Washington Commanders",
           "side_verified": true,
           "side_source": "marketSides.long.team",
           "type": "Props & other",
-          "line": "2",
-          "bid": 0.85,
+          "line": "20",
+          "bid": 0.83,
           "ask": 0.86,
-          "spread": 0.01,
+          "spread": 0.03,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:04:46.812220+00:00",
+          "quote_checked_utc": "2027-01-02T14:25:54.229084+00:00",
           "quote_warning": null
         },
         {
@@ -1002,55 +970,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:04:46.970668+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-was-jax-2027-01-02-rec-antwil-gte3",
-          "title": "Antonio Williams 3+ Rec",
-          "outcome": "Washington Commanders",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "3",
-          "bid": 0.84,
-          "ask": 0.85,
-          "spread": 0.01,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2027-01-02T07:04:47.122120+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-was-jax-2027-01-02-rec-auseke-gte1",
-          "title": "Austin Ekeler 1+ Rec",
-          "outcome": "Washington Commanders",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "1",
-          "bid": 0.84,
-          "ask": 0.85,
-          "spread": 0.01,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2027-01-02T07:04:47.282378+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-was-jax-2027-01-02-recyd-jakomey-gte20",
-          "title": "Jakobi Meyers 20+ Rec Yds",
-          "outcome": "Jacksonville Jaguars",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "20",
-          "bid": 0.84,
-          "ask": 0.86,
-          "spread": 0.02,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2027-01-02T07:04:57.472049+00:00",
+          "quote_checked_utc": "2027-01-02T14:26:04.404597+00:00",
           "quote_warning": null
         },
         {
@@ -1061,12 +981,12 @@
           "side_source": "marketSides.long.team",
           "type": "Total",
           "line": "Total 9.5",
-          "bid": 0.84,
-          "ask": 0.85,
-          "spread": 0.01,
+          "bid": 0.83,
+          "ask": 0.86,
+          "spread": 0.03,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:04:57.636704+00:00",
+          "quote_checked_utc": "2027-01-02T14:26:04.500293+00:00",
           "quote_warning": null
         },
         {
@@ -1077,44 +997,76 @@
           "side_source": "marketSides.long.team",
           "type": "Spread",
           "line": "Handicap 19.5 (check sign)",
-          "bid": 0.84,
-          "ask": 0.845,
+          "bid": 0.845,
+          "ask": 0.85,
           "spread": 0.005,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:04:57.695557+00:00",
+          "quote_checked_utc": "2027-01-02T14:26:04.590013+00:00",
           "quote_warning": null
         },
         {
-          "slug": "asc-nfl-was-jax-2027-01-02-2h-pos-10pt5",
-          "title": "JAX -10.5 2H",
-          "outcome": "Washington Commanders",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Spread",
-          "line": "Handicap 10.5 (check sign)",
-          "bid": 0.82,
-          "ask": 0.83,
-          "spread": 0.01,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2027-01-02T07:04:57.750889+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-was-jax-2027-01-02-recyd-stedig-gte20",
-          "title": "Stefon Diggs 20+ Rec Yds",
+          "slug": "astatc-nfl-was-jax-2027-01-02-recyd-chioko-gte10",
+          "title": "Chig Okonkwo 10+ Rec Yds",
           "outcome": "Washington Commanders",
           "side_verified": true,
           "side_source": "marketSides.long.team",
           "type": "Props & other",
-          "line": "20",
+          "line": "10",
+          "bid": 0.84,
+          "ask": 0.85,
+          "spread": 0.01,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2027-01-02T14:26:14.731112+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "astatc-nfl-was-jax-2027-01-02-ptd-trelaw-gte1",
+          "title": "Trevor Lawrence 1+ Pass TD",
+          "outcome": "Jacksonville Jaguars",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Props & other",
+          "line": "1",
           "bid": 0.83,
           "ask": 0.84,
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:05:05.963116+00:00",
+          "quote_checked_utc": "2027-01-02T14:26:14.853724+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "astatc-nfl-was-jax-2027-01-02-rec-chioko-gte2",
+          "title": "Chig Okonkwo 2+ Rec",
+          "outcome": "Washington Commanders",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Props & other",
+          "line": "2",
+          "bid": 0.8,
+          "ask": 0.84,
+          "spread": 0.04,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2027-01-02T14:26:14.950407+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "astatc-nfl-was-jax-2027-01-02-rec-parwas-gte3",
+          "title": "Parker Washington 3+ Rec",
+          "outcome": "Jacksonville Jaguars",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Props & other",
+          "line": "3",
+          "bid": 0.82,
+          "ask": 0.84,
+          "spread": 0.02,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2027-01-02T14:26:15.034224+00:00",
           "quote_warning": null
         },
         {
@@ -1130,7 +1082,7 @@
           "spread": 0.005,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:05:06.145063+00:00",
+          "quote_checked_utc": "2027-01-02T14:26:25.201520+00:00",
           "quote_warning": null
         },
         {
@@ -1146,7 +1098,23 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:05:06.275089+00:00",
+          "quote_checked_utc": "2027-01-02T14:26:25.322169+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "asc-nfl-was-jax-2027-01-02-2h-pos-10pt5",
+          "title": "JAX -10.5 2H",
+          "outcome": "Washington Commanders",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Spread",
+          "line": "Handicap 10.5 (check sign)",
+          "bid": 0.82,
+          "ask": 0.83,
+          "spread": 0.01,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2027-01-02T14:26:25.409362+00:00",
           "quote_warning": null
         },
         {
@@ -1162,7 +1130,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:05:06.428391+00:00",
+          "quote_checked_utc": "2027-01-02T14:26:33.574742+00:00",
           "quote_warning": null
         },
         {
@@ -1178,7 +1146,23 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:05:16.632589+00:00",
+          "quote_checked_utc": "2027-01-02T14:26:33.721516+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "astatc-nfl-was-jax-2027-01-02-rec-auseke-gte1",
+          "title": "Austin Ekeler 1+ Rec",
+          "outcome": "Washington Commanders",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Props & other",
+          "line": "1",
+          "bid": 0.82,
+          "ask": 0.83,
+          "spread": 0.01,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2027-01-02T14:26:33.806338+00:00",
           "quote_warning": null
         },
         {
@@ -1194,23 +1178,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:05:16.780455+00:00",
-          "quote_warning": null
-        },
-        {
-          "slug": "astatc-nfl-was-jax-2027-01-02-rec-brestr-gte2",
-          "title": "Brenton Strange 2+ Rec",
-          "outcome": "Jacksonville Jaguars",
-          "side_verified": true,
-          "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "2",
-          "bid": 0.8,
-          "ask": 0.83,
-          "spread": 0.03,
-          "liquidity": null,
-          "volume": null,
-          "quote_checked_utc": "2027-01-02T07:05:16.962618+00:00",
+          "quote_checked_utc": "2027-01-02T14:26:41.951589+00:00",
           "quote_warning": null
         },
         {
@@ -1226,23 +1194,23 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:05:17.116999+00:00",
+          "quote_checked_utc": "2027-01-02T14:26:42.066862+00:00",
           "quote_warning": null
         },
         {
-          "slug": "astatc-nfl-was-jax-2027-01-02-ptd-trelaw-gte1",
-          "title": "Trevor Lawrence 1+ Pass TD",
-          "outcome": "Jacksonville Jaguars",
+          "slug": "asc-nfl-was-jax-2027-01-02-pos-17pt5",
+          "title": "JAX -17.5",
+          "outcome": "Washington Commanders",
           "side_verified": true,
           "side_source": "marketSides.long.team",
-          "type": "Props & other",
-          "line": "1",
-          "bid": 0.81,
+          "type": "Spread",
+          "line": "Handicap 17.5 (check sign)",
+          "bid": 0.815,
           "ask": 0.82,
-          "spread": 0.01,
+          "spread": 0.005,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:05:27.245678+00:00",
+          "quote_checked_utc": "2027-01-02T14:26:42.157941+00:00",
           "quote_warning": null
         },
         {
@@ -1258,7 +1226,7 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:05:27.308205+00:00",
+          "quote_checked_utc": "2027-01-02T14:26:50.344977+00:00",
           "quote_warning": null
         },
         {
@@ -1274,7 +1242,39 @@
           "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:05:27.472564+00:00",
+          "quote_checked_utc": "2027-01-02T14:26:50.468499+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "astatc-nfl-was-jax-2027-01-02-rec-antwil-gte3",
+          "title": "Antonio Williams 3+ Rec",
+          "outcome": "Washington Commanders",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Props & other",
+          "line": "3",
+          "bid": 0.8,
+          "ask": 0.81,
+          "spread": 0.01,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2027-01-02T14:27:00.604837+00:00",
+          "quote_warning": null
+        },
+        {
+          "slug": "astatc-nfl-was-jax-2027-01-02-rec-brestr-gte2",
+          "title": "Brenton Strange 2+ Rec",
+          "outcome": "Jacksonville Jaguars",
+          "side_verified": true,
+          "side_source": "marketSides.long.team",
+          "type": "Props & other",
+          "line": "2",
+          "bid": 0.79,
+          "ask": 0.82,
+          "spread": 0.03,
+          "liquidity": null,
+          "volume": null,
+          "quote_checked_utc": "2027-01-02T14:27:00.633671+00:00",
           "quote_warning": null
         },
         {
@@ -1285,16 +1285,16 @@
           "side_source": "marketSides.long.team",
           "type": "Props & other",
           "line": "0.5",
-          "bid": null,
-          "ask": null,
-          "spread": null,
+          "bid": 0.81,
+          "ask": 0.82,
+          "spread": 0.01,
           "liquidity": null,
           "volume": null,
-          "quote_checked_utc": "2027-01-02T07:05:27.526509+00:00",
-          "quote_warning": "Quote unavailable: <!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class"
+          "quote_checked_utc": "2027-01-02T14:27:00.780902+00:00",
+          "quote_warning": null
         }
       ],
-      "discovered_market_count": 764
+      "discovered_market_count": 771
     }
   ],
   "execution_warning": "Read-only data; refresh the exact market before trading. No order execution."
